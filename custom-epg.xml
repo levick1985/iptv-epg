@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv date="20261203105000 +0000" generator-info-name="Custom-EPG">
+<tv date="20261203110100 +0000" generator-info-name="Custom-EPG-Complete">
   <!-- ===================================================================== -->
-  <!-- CHANNELS                                                              -->
+  <!-- CHANNELS (NON-RELAX LIVE TV)                                          -->
   <!-- ===================================================================== -->
 
-  <!-- Verified UK Sports & 4K -->
+  <!-- Existing Verified UK Sports & 4K -->
   <channel id="tntultimate.uk">
     <display-name lang="en">TNT Sports Ultimate</display-name>
   </channel>
@@ -22,7 +22,7 @@
     <display-name lang="en">Sky Sports Darts</display-name>
   </channel>
 
-  <!-- 4K & Specialty Sports -->
+  <!-- Existing 4K & Specialty Sports -->
   <channel id="4k.vsport.plus">
     <display-name lang="en">4K V SPORT Plus</display-name>
   </channel>
@@ -33,7 +33,7 @@
     <display-name lang="en">Super Football</display-name>
   </channel>
 
-  <!-- DAZN Boxing & Matchroom -->
+  <!-- Existing DAZN Boxing & Matchroom -->
   <channel id="dazn.matchroom.boxing">
     <display-name lang="en">Dazn Matchroom Boxing</display-name>
   </channel>
@@ -50,7 +50,7 @@
     <display-name lang="en">DAZN Boxing TV 4</display-name>
   </channel>
 
-  <!-- Canal Plus Extra PPV & My Team Sports -->
+  <!-- Existing Canal Plus Extra PPV & My Team Sports -->
   <channel id="canal.plus.extra.8.ppv">
     <display-name lang="en">Canal Plus Extra 8 Ppv</display-name>
   </channel>
@@ -64,21 +64,1497 @@
     <display-name lang="en">Sport 2 My Team Tv</display-name>
   </channel>
 
-  <!-- 4K Relax Channels -->
-  <channel id="4k.relax.1">
-    <display-name lang="en">4K RELAX 1 3840P</display-name>
+  <!-- Additional 4K UHD Sports & General Channels -->
+  <channel id="4k.vsport">
+    <display-name lang="en">4K V SPORT</display-name>
   </channel>
-  <channel id="4k.relax.2">
-    <display-name lang="en">4K RELAX 2 3840P</display-name>
+  <channel id="4k.eleven.sports">
+    <display-name lang="en">4K ELEVEN SPORTS</display-name>
   </channel>
-  <channel id="4k.relax.3">
-    <display-name lang="en">4K RELAX 3 3840P</display-name>
+  <channel id="4k.eleven.sports.1">
+    <display-name lang="en">4K ELEVEN SPORTS 1</display-name>
   </channel>
-  <channel id="4k.relax.4">
-    <display-name lang="en">4K RELAX 4 3840P</display-name>
+  <channel id="4k.yes.sport.5">
+    <display-name lang="en">4K YES SPORT 5</display-name>
   </channel>
-  <channel id="4k.relax.5">
-    <display-name lang="en">4K RELAX 5 3840P</display-name>
+  <channel id="4k.tnt.sports">
+    <display-name lang="en">4K TNT SPORTS</display-name>
+  </channel>
+  <channel id="4k.sky.sports">
+    <display-name lang="en">4K SKY SPORTS</display-name>
+  </channel>
+  <channel id="4k.sky.sport">
+    <display-name lang="en">4K SKY SPORT</display-name>
+  </channel>
+  <channel id="4k.now.sports.premier.league">
+    <display-name lang="en">4K NOW SPORTS PREMIER LEAGUE</display-name>
+  </channel>
+  <channel id="4k.bein">
+    <display-name lang="en">4K BEIN 4K</display-name>
+  </channel>
+  <channel id="4k.ziggo.sport">
+    <display-name lang="en">4K ZIGGO SPORT</display-name>
+  </channel>
+  <channel id="4k.espn">
+    <display-name lang="en">4K ESPN</display-name>
+  </channel>
+  <channel id="4k.sportsnet.360">
+    <display-name lang="en">4K SPORTSNET 360</display-name>
+  </channel>
+  <channel id="4k.la.1">
+    <display-name lang="en">4K LA 1</display-name>
+  </channel>
+  <channel id="4k.canal.decasa">
+    <display-name lang="en">4K CANAL DECASA</display-name>
+  </channel>
+  <channel id="4k.odisea">
+    <display-name lang="en">4K ODISEA</display-name>
+  </channel>
+  <channel id="4k.irib">
+    <display-name lang="en">4K IRIB</display-name>
+  </channel>
+  <channel id="4k.bloomberg.plus">
+    <display-name lang="en">4K BLOOMBERG Plus</display-name>
+  </channel>
+  <channel id="4k.home">
+    <display-name lang="en">4K HOME</display-name>
+  </channel>
+  <channel id="4k.qvc">
+    <display-name lang="en">4K QVC</display-name>
+  </channel>
+  <channel id="4k.decasa">
+    <display-name lang="en">4K DECASA</display-name>
+  </channel>
+  <channel id="4k.cocina">
+    <display-name lang="en">4K COCINA</display-name>
+  </channel>
+  <channel id="4k.museum">
+    <display-name lang="en">4K MUSEUM</display-name>
+  </channel>
+  <channel id="4k.slow">
+    <display-name lang="en">4K SLOW</display-name>
+  </channel>
+  <channel id="4k.love.nature">
+    <display-name lang="en">4K LOVE NATURE</display-name>
+  </channel>
+  <channel id="4k.tf1">
+    <display-name lang="en">4K TF1</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.1">
+    <display-name lang="en">4K SKY PRIMAFILA 1</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.2">
+    <display-name lang="en">4K SKY PRIMAFILA 2</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.3">
+    <display-name lang="en">4K SKY PRIMAFILA 3</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.4">
+    <display-name lang="en">4K SKY PRIMAFILA 4</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.5">
+    <display-name lang="en">4K SKY PRIMAFILA 5</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.6">
+    <display-name lang="en">4K SKY PRIMAFILA 6</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.7">
+    <display-name lang="en">4K SKY PRIMAFILA 7</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.8">
+    <display-name lang="en">4K SKY PRIMAFILA 8</display-name>
+  </channel>
+  <channel id="4k.sky.primafila.9">
+    <display-name lang="en">4K SKY PRIMAFILA 9</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: UK & General Sports -->
+  <channel id="sky.sport.news.uk">
+    <display-name lang="en">Sky Sport News</display-name>
+  </channel>
+  <channel id="sky.sport.cricket.uk">
+    <display-name lang="en">Sky Sport Cricket</display-name>
+  </channel>
+  <channel id="sky.sport.action.uk">
+    <display-name lang="en">Sky Sport Action</display-name>
+  </channel>
+  <channel id="sky.sport.golf.uk">
+    <display-name lang="en">Sky Sport Golf</display-name>
+  </channel>
+  <channel id="sky.sport.mix.uk">
+    <display-name lang="en">Sky Sport Mix</display-name>
+  </channel>
+  <channel id="sky.sport.plus.uk">
+    <display-name lang="en">Sky Sport Plus</display-name>
+  </channel>
+  <channel id="sky.sport.racing.uk">
+    <display-name lang="en">Sky Sport Racing</display-name>
+  </channel>
+  <channel id="sky.sport.tennis.uk">
+    <display-name lang="en">Sky Sport Tennis</display-name>
+  </channel>
+  <channel id="sky.witness.uk">
+    <display-name lang="en">Sky Witness</display-name>
+  </channel>
+  <channel id="tnt.sport.1.uk">
+    <display-name lang="en">Tnt Sport 1</display-name>
+  </channel>
+  <channel id="tnt.sport.2.uk">
+    <display-name lang="en">Tnt Sport 2</display-name>
+  </channel>
+  <channel id="tnt.sport.3.uk">
+    <display-name lang="en">Tnt Sport 3</display-name>
+  </channel>
+  <channel id="tnt.sport.4.uk">
+    <display-name lang="en">Tnt Sport 4</display-name>
+  </channel>
+  <channel id="sky.sport.football.uk">
+    <display-name lang="en">Sky Sport Football</display-name>
+  </channel>
+  <channel id="premier.sport.1.uk">
+    <display-name lang="en">Premier Sport 1</display-name>
+  </channel>
+  <channel id="premier.sport.2.uk">
+    <display-name lang="en">Premier Sport 2</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Singapore & New Zealand -->
+  <channel id="hub.premier.1.sg">
+    <display-name lang="en">Hub Premier 1</display-name>
+  </channel>
+  <channel id="hub.premier.2.sg">
+    <display-name lang="en">Hub Premier 2</display-name>
+  </channel>
+  <channel id="hub.premier.3.sg">
+    <display-name lang="en">Hub Premier 3</display-name>
+  </channel>
+  <channel id="hub.premier.4.sg">
+    <display-name lang="en">Hub Premier 4</display-name>
+  </channel>
+  <channel id="hub.premier.5.sg">
+    <display-name lang="en">Hub Premier 5</display-name>
+  </channel>
+  <channel id="hub.premier.6.sg">
+    <display-name lang="en">Hub Premier 6</display-name>
+  </channel>
+  <channel id="hub.premier.7.sg">
+    <display-name lang="en">Hub Premier 7</display-name>
+  </channel>
+  <channel id="hub.premier.8.sg">
+    <display-name lang="en">Hub Premier 8</display-name>
+  </channel>
+  <channel id="hub.premier.9.sg">
+    <display-name lang="en">Hub Premier 9</display-name>
+  </channel>
+  <channel id="hub.premier.10.sg">
+    <display-name lang="en">Hub Premier 10</display-name>
+  </channel>
+  <channel id="hub.premier.11.sg">
+    <display-name lang="en">Hub Premier 11</display-name>
+  </channel>
+  <channel id="hub.bein.sports.1.sg">
+    <display-name lang="en">Hub Bein Sports 1</display-name>
+  </channel>
+  <channel id="hub.bein.sports.2.sg">
+    <display-name lang="en">Hub Bein Sports 2</display-name>
+  </channel>
+  <channel id="hub.bein.sports.3.sg">
+    <display-name lang="en">Hub Bein Sports 3</display-name>
+  </channel>
+  <channel id="hub.bein.sports.4.sg">
+    <display-name lang="en">Hub Bein Sports 4</display-name>
+  </channel>
+  <channel id="hub.bein.sports.5.sg">
+    <display-name lang="en">Hub Bein Sports 5</display-name>
+  </channel>
+  <channel id="hub.sports.1.sg">
+    <display-name lang="en">Hub Sports 1</display-name>
+  </channel>
+  <channel id="hub.sports.2.sg">
+    <display-name lang="en">Hub Sports 2</display-name>
+  </channel>
+  <channel id="hub.sports.3.sg">
+    <display-name lang="en">Hub Sports 3</display-name>
+  </channel>
+  <channel id="hub.sports.4.sg">
+    <display-name lang="en">Hub Sports 4</display-name>
+  </channel>
+  <channel id="hub.sports.5.sg">
+    <display-name lang="en">Hub Sports 5</display-name>
+  </channel>
+  <channel id="hub.sports.6.sg">
+    <display-name lang="en">Hub Sports 6</display-name>
+  </channel>
+  <channel id="hub.sports.7.sg">
+    <display-name lang="en">Hub Sports 7</display-name>
+  </channel>
+  <channel id="hub.sports.8.sg">
+    <display-name lang="en">Hub Sports 8</display-name>
+  </channel>
+  <channel id="sky.sport.premier.league.nz">
+    <display-name lang="en">Sky Sport Premier League NZ</display-name>
+  </channel>
+  <channel id="sky.sport.select.nz">
+    <display-name lang="en">Sky Sport Select NZ</display-name>
+  </channel>
+  <channel id="sky.espn.1.nz">
+    <display-name lang="en">Sky Espn 1 NZ</display-name>
+  </channel>
+  <channel id="sky.espn.2.nz">
+    <display-name lang="en">Sky Espn 2 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.1.nz">
+    <display-name lang="en">Sky Sport 1 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.2.nz">
+    <display-name lang="en">Sky Sport 2 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.3.nz">
+    <display-name lang="en">Sky Sport 3 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.4.nz">
+    <display-name lang="en">Sky Sport 4 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.5.nz">
+    <display-name lang="en">Sky Sport 5 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.6.nz">
+    <display-name lang="en">Sky Sport 6 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.7.nz">
+    <display-name lang="en">Sky Sport 7 NZ</display-name>
+  </channel>
+  <channel id="sky.sport.9.nz">
+    <display-name lang="en">Sky Sport 9 NZ</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Germany & Austria -->
+  <channel id="sky.sport.news.de">
+    <display-name lang="de">Sky Sport News DE</display-name>
+  </channel>
+  <channel id="sky.sport.premier.league.de">
+    <display-name lang="de">Sky Sport Premier League DE</display-name>
+  </channel>
+  <channel id="sky.sport.top.event.de">
+    <display-name lang="de">Sky Sport Top Event DE</display-name>
+  </channel>
+  <channel id="sky.sport.mix.de">
+    <display-name lang="de">Sky Sport Mix DE</display-name>
+  </channel>
+  <channel id="sky.sport.f1.de">
+    <display-name lang="de">Sky Sport F1 DE</display-name>
+  </channel>
+  <channel id="sky.sport.tennis.de">
+    <display-name lang="de">Sky Sport Tennis DE</display-name>
+  </channel>
+  <channel id="sky.sport.golf.de">
+    <display-name lang="de">Sky Sport Golf DE</display-name>
+  </channel>
+  <channel id="eurosport.1.de">
+    <display-name lang="de">Euro Sport 1 DE</display-name>
+  </channel>
+  <channel id="sky.sport.1.de">
+    <display-name lang="de">Sky Sport 1 DE</display-name>
+  </channel>
+  <channel id="sky.sport.2.de">
+    <display-name lang="de">Sky Sport 2 DE</display-name>
+  </channel>
+  <channel id="sky.sport.3.de">
+    <display-name lang="de">Sky Sport 3 DE</display-name>
+  </channel>
+  <channel id="sky.sport.4.de">
+    <display-name lang="de">Sky Sport 4 DE</display-name>
+  </channel>
+  <channel id="sky.sport.5.de">
+    <display-name lang="de">Sky Sport 5 DE</display-name>
+  </channel>
+  <channel id="sky.sport.7.de">
+    <display-name lang="de">Sky Sport 7 DE</display-name>
+  </channel>
+  <channel id="sky.sport.8.de">
+    <display-name lang="de">Sky Sport 8 DE</display-name>
+  </channel>
+  <channel id="sky.sport.9.de">
+    <display-name lang="de">Sky Sport 9 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.de">
+    <display-name lang="de">Sky Sport Bundesliga DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.1.de">
+    <display-name lang="de">Sky Sport Bundesliga 1 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.2.de">
+    <display-name lang="de">Sky Sport Bundesliga 2 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.3.de">
+    <display-name lang="de">Sky Sport Bundesliga 3 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.4.de">
+    <display-name lang="de">Sky Sport Bundesliga 4 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.5.de">
+    <display-name lang="de">Sky Sport Bundesliga 5 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.6.de">
+    <display-name lang="de">Sky Sport Bundesliga 6 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.7.de">
+    <display-name lang="de">Sky Sport Bundesliga 7 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.8.de">
+    <display-name lang="de">Sky Sport Bundesliga 8 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.9.de">
+    <display-name lang="de">Sky Sport Bundesliga 9 DE</display-name>
+  </channel>
+  <channel id="sky.sport.bundesliga.10.de">
+    <display-name lang="de">Sky Sport Bundesliga 10 DE</display-name>
+  </channel>
+  <channel id="sport.3.my.team">
+    <display-name lang="de">Sport 3 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.4.my.team">
+    <display-name lang="de">Sport 4 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.5.my.team">
+    <display-name lang="de">Sport 5 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.6.my.team">
+    <display-name lang="de">Sport 6 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.7.my.team">
+    <display-name lang="de">Sport 7 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.8.my.team">
+    <display-name lang="de">Sport 8 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.9.my.team">
+    <display-name lang="de">Sport 9 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.10.my.team">
+    <display-name lang="de">Sport 10 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.11.my.team">
+    <display-name lang="de">Sport 11 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.12.my.team">
+    <display-name lang="de">Sport 12 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.13.my.team">
+    <display-name lang="de">Sport 13 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.14.my.team">
+    <display-name lang="de">Sport 14 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.15.my.team">
+    <display-name lang="de">Sport 15 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.16.my.team">
+    <display-name lang="de">Sport 16 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.17.my.team">
+    <display-name lang="de">Sport 17 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.18.my.team">
+    <display-name lang="de">Sport 18 My Team Tv</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Italy -->
+  <channel id="lega.volley.summer.tour.it">
+    <display-name lang="it">Lega Volley Summer Tour</display-name>
+  </channel>
+  <channel id="gf.vip.party.it">
+    <display-name lang="it">Gf Vip Party</display-name>
+  </channel>
+  <channel id="gf.vip.diretta.it">
+    <display-name lang="it">Gf Vip Diretta</display-name>
+  </channel>
+  <channel id="gf.vip.regia.1.it">
+    <display-name lang="it">Gf Vip Regia 1</display-name>
+  </channel>
+  <channel id="gf.vip.regia.2.it">
+    <display-name lang="it">Gf Vip Regia 2</display-name>
+  </channel>
+  <channel id="gf.vip.un.ora.fa.it">
+    <display-name lang="it">Gf Vip Un Ora Fa</display-name>
+  </channel>
+  <channel id="sky.sport.24.it">
+    <display-name lang="it">Sky Sport 24</display-name>
+  </channel>
+  <channel id="sky.sport.251.it">
+    <display-name lang="it">Sky Sport 251</display-name>
+  </channel>
+  <channel id="sky.sport.252.it">
+    <display-name lang="it">Sky Sport 252</display-name>
+  </channel>
+  <channel id="sky.sport.253.it">
+    <display-name lang="it">Sky Sport 253</display-name>
+  </channel>
+  <channel id="sky.sport.254.it">
+    <display-name lang="it">Sky Sport 254</display-name>
+  </channel>
+  <channel id="sky.sport.255.it">
+    <display-name lang="it">Sky Sport 255</display-name>
+  </channel>
+  <channel id="sky.sport.256.it">
+    <display-name lang="it">Sky Sport 256</display-name>
+  </channel>
+  <channel id="sky.sport.257.it">
+    <display-name lang="it">Sky Sport 257</display-name>
+  </channel>
+  <channel id="sky.sport.258.it">
+    <display-name lang="it">Sky Sport 258</display-name>
+  </channel>
+  <channel id="sky.sport.259.it">
+    <display-name lang="it">Sky Sport 259</display-name>
+  </channel>
+  <channel id="sky.sport.arena.it">
+    <display-name lang="it">Sky Sport Arena</display-name>
+  </channel>
+  <channel id="sky.sport.nba.basket.it">
+    <display-name lang="it">Sky Sport Nba Basket</display-name>
+  </channel>
+  <channel id="sky.sport.calcio.it">
+    <display-name lang="it">Sky Sport Calcio</display-name>
+  </channel>
+  <channel id="sky.sport.f1.it">
+    <display-name lang="it">Sky Sport F1 IT</display-name>
+  </channel>
+  <channel id="sky.sport.golf.it">
+    <display-name lang="it">Sky Sport Golf IT</display-name>
+  </channel>
+  <channel id="sky.sport.legend.it">
+    <display-name lang="it">Sky Sport Legend</display-name>
+  </channel>
+  <channel id="sky.sport.max.it">
+    <display-name lang="it">Sky Sport Max</display-name>
+  </channel>
+  <channel id="sky.sport.mix.it">
+    <display-name lang="it">Sky Sport Mix IT</display-name>
+  </channel>
+  <channel id="sky.sport.motogp.it">
+    <display-name lang="it">Sky Sport Motogp</display-name>
+  </channel>
+  <channel id="sky.sport.tennis.it">
+    <display-name lang="it">Sky Sport Tennis IT</display-name>
+  </channel>
+  <channel id="sky.sport.uno.it">
+    <display-name lang="it">Sky Sport Uno</display-name>
+  </channel>
+  <channel id="rai.sport.it">
+    <display-name lang="it">Rai Sport</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: DAZN & PPV -->
+  <channel id="dazn.acl.cornhole">
+    <display-name lang="en">Dazn Acl Cornhole Tv</display-name>
+  </channel>
+  <channel id="dazn.billiard">
+    <display-name lang="en">Dazn Billiard Tv</display-name>
+  </channel>
+  <channel id="dazn.boxing.tv">
+    <display-name lang="en">Dazn Boxing Tv</display-name>
+  </channel>
+  <channel id="dazn.combat">
+    <display-name lang="en">Dazn Combat</display-name>
+  </channel>
+  <channel id="dazn.unbeaten">
+    <display-name lang="en">Dazn Unbeaten</display-name>
+  </channel>
+  <channel id="dazn.zona.it">
+    <display-name lang="it">Dazn Zona It</display-name>
+  </channel>
+  <channel id="dazn.eurosport.1.it">
+    <display-name lang="it">Dazn Eurosport 1 It</display-name>
+  </channel>
+  <channel id="dazn.eurosport.2.it">
+    <display-name lang="it">Dazn Eurosport 2 It</display-name>
+  </channel>
+  <channel id="dazn.inter.milan.it">
+    <display-name lang="it">Dazn Inter Milan Tv It</display-name>
+  </channel>
+  <channel id="dazn.lacrosse">
+    <display-name lang="en">Dazn Lacrosse Tv</display-name>
+  </channel>
+  <channel id="dazn.mbl">
+    <display-name lang="en">Dazn Mbl</display-name>
+  </channel>
+  <channel id="dazn.milan.it">
+    <display-name lang="it">Dazn Milan Tv It</display-name>
+  </channel>
+  <channel id="dazn.motorvision">
+    <display-name lang="en">Dazn Motorvision Tv</display-name>
+  </channel>
+  <channel id="dazn.nba">
+    <display-name lang="en">Dazn Nba</display-name>
+  </channel>
+  <channel id="dazn.nfl.network">
+    <display-name lang="en">Dazn Nfl Network</display-name>
+  </channel>
+  <channel id="dazn.pdc.darts">
+    <display-name lang="en">Dazn Pdc Darts</display-name>
+  </channel>
+  <channel id="dazn.pga.tour">
+    <display-name lang="en">Dazn Pga Tour</display-name>
+  </channel>
+  <channel id="dazn.pll.network">
+    <display-name lang="en">Dazn Pll Network</display-name>
+  </channel>
+  <channel id="dazn.power.sports.world">
+    <display-name lang="en">Dazn Power Sports World</display-name>
+  </channel>
+  <channel id="dazn.red.bull">
+    <display-name lang="en">Dazn Red Bull Tv</display-name>
+  </channel>
+  <channel id="dazn.moto.america">
+    <display-name lang="en">Dazn Moto America</display-name>
+  </channel>
+  <channel id="dazn.1.fast.plus">
+    <display-name lang="en">Dazn 1 Fast Plus</display-name>
+  </channel>
+  <channel id="dazn.2.es">
+    <display-name lang="es">Dazn 2 Es</display-name>
+  </channel>
+  <channel id="ppv.main">
+    <display-name lang="en">Ppv</display-name>
+  </channel>
+  <channel id="ppv.ufc.main.event">
+    <display-name lang="en">Ppv Ufc Main Event</display-name>
+  </channel>
+  <channel id="ppv.wwe.main.event">
+    <display-name lang="en">Ppv Wwe Main Event</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Poland -->
+  <channel id="canal.plus.pl">
+    <display-name lang="pl">Canal Plus PL</display-name>
+  </channel>
+  <channel id="eleven.pl">
+    <display-name lang="pl">Eleven PL</display-name>
+  </channel>
+  <channel id="eleven.sport.1.pl">
+    <display-name lang="pl">Eleven Sport 1 PL</display-name>
+  </channel>
+  <channel id="eleven.sport.2.pl">
+    <display-name lang="pl">Eleven Sport 2 PL</display-name>
+  </channel>
+  <channel id="eleven.sport.3.pl">
+    <display-name lang="pl">Eleven Sport 3 PL</display-name>
+  </channel>
+  <channel id="eleven.sport.4.pl">
+    <display-name lang="pl">Eleven Sport 4 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.1.pl">
+    <display-name lang="pl">Polsat Sport 1 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.2.pl">
+    <display-name lang="pl">Polsat Sport 2 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.3.pl">
+    <display-name lang="pl">Polsat Sport 3 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.premium.1.pl">
+    <display-name lang="pl">Polsat Sport Premium 1 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.premium.2.pl">
+    <display-name lang="pl">Polsat Sport Premium 2 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.extra.1.pl">
+    <display-name lang="pl">Polsat Sport Extra 1 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.extra.2.pl">
+    <display-name lang="pl">Polsat Sport Extra 2 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.extra.3.pl">
+    <display-name lang="pl">Polsat Sport Extra 3 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.extra.4.pl">
+    <display-name lang="pl">Polsat Sport Extra 4 PL</display-name>
+  </channel>
+  <channel id="polsat.sport.fight.pl">
+    <display-name lang="pl">Polsat Sport Fight PL</display-name>
+  </channel>
+  <channel id="polsat.games.pl">
+    <display-name lang="pl">Polsat Games PL</display-name>
+  </channel>
+  <channel id="canal.plus.360.pl">
+    <display-name lang="pl">Canal Plus 360 PL</display-name>
+  </channel>
+  <channel id="canal.plus.premium.pl">
+    <display-name lang="pl">Canal Plus Premium PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.1.pl">
+    <display-name lang="pl">Canal Plus Extra 1 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.2.pl">
+    <display-name lang="pl">Canal Plus Extra 2 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.3.pl">
+    <display-name lang="pl">Canal Plus Extra 3 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.4.pl">
+    <display-name lang="pl">Canal Plus Extra 4 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.5.pl">
+    <display-name lang="pl">Canal Plus Extra 5 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.6.pl">
+    <display-name lang="pl">Canal Plus Extra 6 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.7.pl">
+    <display-name lang="pl">Canal Plus Extra 7 PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.10.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 10 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.11.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 11 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.12.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 12 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.13.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 13 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.14.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 14 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.15.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 15 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.16.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 16 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.17.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 17 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.extra.18.ppv.pl">
+    <display-name lang="pl">Canal Plus Extra 18 Ppv PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.pl">
+    <display-name lang="pl">Canal Plus Sport PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.1.pl">
+    <display-name lang="pl">Canal Plus Sport 1 PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.2.pl">
+    <display-name lang="pl">Canal Plus Sport 2 PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.3.pl">
+    <display-name lang="pl">Canal Plus Sport 3 PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.4.pl">
+    <display-name lang="pl">Canal Plus Sport 4 PL</display-name>
+  </channel>
+  <channel id="canal.plus.sport.5.pl">
+    <display-name lang="pl">Canal Plus Sport 5 PL</display-name>
+  </channel>
+  <channel id="eurosport.1.pl">
+    <display-name lang="pl">Eurosport 1 PL</display-name>
+  </channel>
+  <channel id="eurosport.2.pl">
+    <display-name lang="pl">Eurosport 2 PL</display-name>
+  </channel>
+  <channel id="fight.klub.pl">
+    <display-name lang="pl">Fight Klub PL</display-name>
+  </channel>
+  <channel id="extreme.sports.pl">
+    <display-name lang="pl">Extreme Sports PL</display-name>
+  </channel>
+  <channel id="tvp.sport.pl">
+    <display-name lang="pl">Tvp Sport PL</display-name>
+  </channel>
+  <channel id="canal.plus.event.1.pl">
+    <display-name lang="pl">Canal Plus Event 1 PL</display-name>
+  </channel>
+  <channel id="canal.plus.event.2.pl">
+    <display-name lang="pl">Canal Plus Event 2 PL</display-name>
+  </channel>
+  <channel id="canal.plus.event.3.pl">
+    <display-name lang="pl">Canal Plus Event 3 PL</display-name>
+  </channel>
+  <channel id="canal.plus.event.4.pl">
+    <display-name lang="pl">Canal Plus Event 4 PL</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Finland & Baltics -->
+  <channel id="fl.eurosport.1">
+    <display-name lang="fi">Fl Eurosport 1</display-name>
+  </channel>
+  <channel id="fl.eurosport.2">
+    <display-name lang="fi">Fl Eurosport 2</display-name>
+  </channel>
+  <channel id="fl.mtv.urheilu.1">
+    <display-name lang="fi">Fl Mtv Urheilu 1</display-name>
+  </channel>
+  <channel id="fl.mtv.urheilu.2">
+    <display-name lang="fi">Fl Mtv Urheilu 2</display-name>
+  </channel>
+  <channel id="fl.vsport.suomi">
+    <display-name lang="fi">Fl V Sport Suomi</display-name>
+  </channel>
+  <channel id="fl.vsport.football">
+    <display-name lang="fi">Fl V Sport Football</display-name>
+  </channel>
+  <channel id="fl.vsport.golf">
+    <display-name lang="fi">Fl V Sport Golf</display-name>
+  </channel>
+  <channel id="fl.vsport.motor">
+    <display-name lang="fi">Fl V Sport Motor</display-name>
+  </channel>
+  <channel id="fl.vsport.vinter">
+    <display-name lang="fi">Fl V Sport Vinter</display-name>
+  </channel>
+  <channel id="fl.viasat.sport.1.suomi">
+    <display-name lang="fi">Fl Viasat Sport 1 Suomi</display-name>
+  </channel>
+  <channel id="fl.viasat.sport.2.suomi">
+    <display-name lang="fi">Fl Viasat Sport 2 Suomi</display-name>
+  </channel>
+  <channel id="best4.sport.tv.lv">
+    <display-name lang="lv">Best4 Sport Tv</display-name>
+  </channel>
+  <channel id="best4.sport.tv.2.lv">
+    <display-name lang="lv">Best4 Sport Tv 2</display-name>
+  </channel>
+  <channel id="euro.sport.1">
+    <display-name lang="en">Euro Sport 1</display-name>
+  </channel>
+  <channel id="euro.sport.2">
+    <display-name lang="en">Euro Sport 2</display-name>
+  </channel>
+  <channel id="go3.sport.1.lv">
+    <display-name lang="lv">Go3 Sport 1</display-name>
+  </channel>
+  <channel id="go3.sport.2.lv">
+    <display-name lang="lv">Go3 Sport 2</display-name>
+  </channel>
+  <channel id="go3.sport.3.lv">
+    <display-name lang="lv">Go3 Sport 3</display-name>
+  </channel>
+  <channel id="go3.sport.open.lv">
+    <display-name lang="lv">Go3 Sport Open</display-name>
+  </channel>
+  <channel id="setanta.sports.1">
+    <display-name lang="en">Setanta Sports 1</display-name>
+  </channel>
+  <channel id="setanta.sports.2">
+    <display-name lang="en">Setanta Sports 2</display-name>
+  </channel>
+  <channel id="tv3.life.lv">
+    <display-name lang="lv">Tv3 Life</display-name>
+  </channel>
+  <channel id="nba.tv">
+    <display-name lang="en">Nba</display-name>
+  </channel>
+  <channel id="fight.sports">
+    <display-name lang="en">Fight Sports</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Chile & Israel -->
+  <channel id="espn.1.cl">
+    <display-name lang="es">Espn 1 CL</display-name>
+  </channel>
+  <channel id="espn.2.cl">
+    <display-name lang="es">Espn 2 CL</display-name>
+  </channel>
+  <channel id="espn.3.cl">
+    <display-name lang="es">Espn 3 CL</display-name>
+  </channel>
+  <channel id="espn.4.cl">
+    <display-name lang="es">Espn 4 CL</display-name>
+  </channel>
+  <channel id="esports.chile">
+    <display-name lang="es">Esports Chile</display-name>
+  </channel>
+  <channel id="golf.channel.cl">
+    <display-name lang="es">Golf Channel CL</display-name>
+  </channel>
+  <channel id="tnt.sport.cl">
+    <display-name lang="es">Tnt Sport CL</display-name>
+  </channel>
+  <channel id="tyc.sport.cl">
+    <display-name lang="es">Tyc Sport CL</display-name>
+  </channel>
+  <channel id="yes.sport.4.il">
+    <display-name lang="he">Yes Sport 4</display-name>
+  </channel>
+  <channel id="yes.5.gold.il">
+    <display-name lang="he">Yes 5 Gold</display-name>
+  </channel>
+  <channel id="yes.5.sport.il">
+    <display-name lang="he">Yes 5 Sport</display-name>
+  </channel>
+  <channel id="yes.5.plus.il">
+    <display-name lang="he">Yes 5 Plus</display-name>
+  </channel>
+  <channel id="yes.5.live.il">
+    <display-name lang="he">Yes 5 Live</display-name>
+  </channel>
+  <channel id="yes.5.stars.il">
+    <display-name lang="he">Yes 5 Stars</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Spain -->
+  <channel id="m.laliga.es">
+    <display-name lang="es">M Laliga</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.1.es">
+    <display-name lang="es">M Laliga De Campeones 1</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.2.es">
+    <display-name lang="es">M Laliga De Campeones 2</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.3.es">
+    <display-name lang="es">M Laliga De Campeones 3</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.4.es">
+    <display-name lang="es">M Laliga De Campeones 4</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.5.es">
+    <display-name lang="es">M Laliga De Campeones 5</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.6.es">
+    <display-name lang="es">M Laliga De Campeones 6</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.7.es">
+    <display-name lang="es">M Laliga De Campeones 7</display-name>
+  </channel>
+  <channel id="m.laliga.de.campeones.8.es">
+    <display-name lang="es">M Laliga De Campeones 8</display-name>
+  </channel>
+  <channel id="laliga.tv.hypermotion.es">
+    <display-name lang="es">Laliga Tv Hypermotion</display-name>
+  </channel>
+  <channel id="laliga.tv.2.hypermotion.es">
+    <display-name lang="es">Laliga Tv 2 Hypermotion</display-name>
+  </channel>
+  <channel id="laliga.tv.3.hypermotion.es">
+    <display-name lang="es">Laliga Tv 3 Hypermotion</display-name>
+  </channel>
+  <channel id="movistar.golf.es">
+    <display-name lang="es">Movistar Golf</display-name>
+  </channel>
+  <channel id="daznt.f1.es">
+    <display-name lang="es">Daznt F1</display-name>
+  </channel>
+  <channel id="m.plus.deportes.1.es">
+    <display-name lang="es">M Plus Deportes 1</display-name>
+  </channel>
+  <channel id="m.plus.deportes.2.es">
+    <display-name lang="es">M Plus Deportes 2</display-name>
+  </channel>
+  <channel id="m.plus.deportes.3.es">
+    <display-name lang="es">M Plus Deportes 3</display-name>
+  </channel>
+  <channel id="m.plus.deportes.4.es">
+    <display-name lang="es">M Plus Deportes 4</display-name>
+  </channel>
+  <channel id="m.plus.deportes.5.es">
+    <display-name lang="es">M Plus Deportes 5</display-name>
+  </channel>
+  <channel id="m.plus.deportes.6.es">
+    <display-name lang="es">M Plus Deportes 6</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Switzerland & Netherlands -->
+  <channel id="blue.sport.1.ch">
+    <display-name lang="de">Blue Sport 1</display-name>
+  </channel>
+  <channel id="blue.sport.1.live.d.ch">
+    <display-name lang="de">Blue Sport 1 Live D</display-name>
+  </channel>
+  <channel id="blue.sport.2.live.d.ch">
+    <display-name lang="de">Blue Sport 2 Live D</display-name>
+  </channel>
+  <channel id="blue.sport.3.ch">
+    <display-name lang="de">Blue Sport 3</display-name>
+  </channel>
+  <channel id="blue.sport.4.ch">
+    <display-name lang="de">Blue Sport 4</display-name>
+  </channel>
+  <channel id="blue.zoom.de.ch">
+    <display-name lang="de">Blue Zoom De</display-name>
+  </channel>
+  <channel id="blue.zoom.fr.ch">
+    <display-name lang="fr">Blue Zoom Fr</display-name>
+  </channel>
+  <channel id="espn.1.ziggo.nl">
+    <display-name lang="nl">Espn 1 Ziggo</display-name>
+  </channel>
+  <channel id="espn.2.ziggo.nl">
+    <display-name lang="nl">Espn 2 Ziggo</display-name>
+  </channel>
+  <channel id="espn.3.ziggo.nl">
+    <display-name lang="nl">Espn 3 Ziggo</display-name>
+  </channel>
+  <channel id="espn.4.ziggo.nl">
+    <display-name lang="nl">Espn 4 Ziggo</display-name>
+  </channel>
+  <channel id="ziggo.sport.1.nl">
+    <display-name lang="nl">Ziggo Sport 1</display-name>
+  </channel>
+  <channel id="ziggo.sport.2.nl">
+    <display-name lang="nl">Ziggo Sport 2</display-name>
+  </channel>
+  <channel id="ziggo.sport.3.nl">
+    <display-name lang="nl">Ziggo Sport 3</display-name>
+  </channel>
+  <channel id="ziggo.sport.4.nl">
+    <display-name lang="nl">Ziggo Sport 4</display-name>
+  </channel>
+  <channel id="ziggo.sport.5.nl">
+    <display-name lang="nl">Ziggo Sport 5</display-name>
+  </channel>
+  <channel id="ziggo.sport.6.nl">
+    <display-name lang="nl">Ziggo Sport 6</display-name>
+  </channel>
+  <channel id="eurosport.1.nl">
+    <display-name lang="nl">Eurosport 1 NL</display-name>
+  </channel>
+  <channel id="eurosport.2.nl">
+    <display-name lang="nl">Eurosport 2 NL</display-name>
+  </channel>
+  <channel id="espn.ziggo.nl">
+    <display-name lang="nl">Espn Ziggo</display-name>
+  </channel>
+  <channel id="ziggo.sport.nl">
+    <display-name lang="nl">Ziggo Sport NL</display-name>
+  </channel>
+  <channel id="ziggo.sport.free.1.nl">
+    <display-name lang="nl">Ziggo Sport Free 1</display-name>
+  </channel>
+  <channel id="ziggo.sport.free.2.nl">
+    <display-name lang="nl">Ziggo Sport Free 2</display-name>
+  </channel>
+  <channel id="viaplay.tv.nl">
+    <display-name lang="nl">Viaplay Tv</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: France & Africa -->
+  <channel id="canal.plus.live.1.fr">
+    <display-name lang="fr">Canal Plus Live 1</display-name>
+  </channel>
+  <channel id="canal.plus.live.2.fr">
+    <display-name lang="fr">Canal Plus Live 2</display-name>
+  </channel>
+  <channel id="canal.plus.live.3.fr">
+    <display-name lang="fr">Canal Plus Live 3</display-name>
+  </channel>
+  <channel id="canal.plus.live.4.fr">
+    <display-name lang="fr">Canal Plus Live 4</display-name>
+  </channel>
+  <channel id="canal.plus.live.5.fr">
+    <display-name lang="fr">Canal Plus Live 5</display-name>
+  </channel>
+  <channel id="canal.plus.live.6.fr">
+    <display-name lang="fr">Canal Plus Live 6</display-name>
+  </channel>
+  <channel id="canal.plus.live.7.fr">
+    <display-name lang="fr">Canal Plus Live 7</display-name>
+  </channel>
+  <channel id="canal.plus.live.8.fr">
+    <display-name lang="fr">Canal Plus Live 8</display-name>
+  </channel>
+  <channel id="canal.plus.live.9.fr">
+    <display-name lang="fr">Canal Plus Live 9</display-name>
+  </channel>
+  <channel id="canal.plus.live.10.fr">
+    <display-name lang="fr">Canal Plus Live 10</display-name>
+  </channel>
+  <channel id="canal.plus.live.11.fr">
+    <display-name lang="fr">Canal Plus Live 11</display-name>
+  </channel>
+  <channel id="canal.plus.live.12.fr">
+    <display-name lang="fr">Canal Plus Live 12</display-name>
+  </channel>
+  <channel id="canal.plus.live.13.fr">
+    <display-name lang="fr">Canal Plus Live 13</display-name>
+  </channel>
+  <channel id="canal.plus.live.14.fr">
+    <display-name lang="fr">Canal Plus Live 14</display-name>
+  </channel>
+  <channel id="canal.plus.live.15.fr">
+    <display-name lang="fr">Canal Plus Live 15</display-name>
+  </channel>
+  <channel id="canal.plus.live.16.fr">
+    <display-name lang="fr">Canal Plus Live 16</display-name>
+  </channel>
+  <channel id="canal.plus.live.17.fr">
+    <display-name lang="fr">Canal Plus Live 17</display-name>
+  </channel>
+  <channel id="canal.plus.live.18.fr">
+    <display-name lang="fr">Canal Plus Live 18</display-name>
+  </channel>
+  <channel id="canal.plus.live.19.fr">
+    <display-name lang="fr">Canal Plus Live 19</display-name>
+  </channel>
+  <channel id="canal.plus.foot.fr">
+    <display-name lang="fr">Canal Plus Foot</display-name>
+  </channel>
+  <channel id="canal.plus.premier.league.fr">
+    <display-name lang="fr">Canal Plus Premier League</display-name>
+  </channel>
+  <channel id="golf.plus.fr">
+    <display-name lang="fr">Golf Plus</display-name>
+  </channel>
+  <channel id="sport.en.france">
+    <display-name lang="fr">Sport En France</display-name>
+  </channel>
+  <channel id="equidia.fr">
+    <display-name lang="fr">Equidia</display-name>
+  </channel>
+  <channel id="automoto.la.chaine.fr">
+    <display-name lang="fr">Automoto La Chaine</display-name>
+  </channel>
+  <channel id="canal.plus.sport.fr">
+    <display-name lang="fr">Canal Plus Sport FR</display-name>
+  </channel>
+  <channel id="bein.sports.1.fr">
+    <display-name lang="fr">Bein Sports 1 FR</display-name>
+  </channel>
+  <channel id="bein.sports.2.fr">
+    <display-name lang="fr">Bein Sports 2 FR</display-name>
+  </channel>
+  <channel id="bein.sports.3.fr">
+    <display-name lang="fr">Bein Sports 3 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.4.fr">
+    <display-name lang="fr">Bein Sports Max 4 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.5.fr">
+    <display-name lang="fr">Bein Sports Max 5 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.6.fr">
+    <display-name lang="fr">Bein Sports Max 6 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.7.fr">
+    <display-name lang="fr">Bein Sports Max 7 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.8.fr">
+    <display-name lang="fr">Bein Sports Max 8 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.9.fr">
+    <display-name lang="fr">Bein Sports Max 9 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.10.fr">
+    <display-name lang="fr">Bein Sports Max 10 FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.4.sd.fr">
+    <display-name lang="fr">Bein Sports Max 4 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.5.sd.fr">
+    <display-name lang="fr">Bein Sports Max 5 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.6.sd.fr">
+    <display-name lang="fr">Bein Sports Max 6 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.7.sd.fr">
+    <display-name lang="fr">Bein Sports Max 7 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.8.sd.fr">
+    <display-name lang="fr">Bein Sports Max 8 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.9.sd.fr">
+    <display-name lang="fr">Bein Sports Max 9 Sd FR</display-name>
+  </channel>
+  <channel id="bein.sports.max.10.sd.fr">
+    <display-name lang="fr">Bein Sports Max 10 Sd FR</display-name>
+  </channel>
+  <channel id="ligue.1.plus.1.fr">
+    <display-name lang="fr">Ligue 1 Plus 1</display-name>
+  </channel>
+  <channel id="ligue.1.plus.2.fr">
+    <display-name lang="fr">Ligue 1 Plus 2</display-name>
+  </channel>
+  <channel id="ligue.1.plus.3.fr">
+    <display-name lang="fr">Ligue 1 Plus 3</display-name>
+  </channel>
+  <channel id="ligue.1.plus.4.fr">
+    <display-name lang="fr">Ligue 1 Plus 4</display-name>
+  </channel>
+  <channel id="ligue.1.plus.5.fr">
+    <display-name lang="fr">Ligue 1 Plus 5</display-name>
+  </channel>
+  <channel id="ligue.1.plus.6.fr">
+    <display-name lang="fr">Ligue 1 Plus 6</display-name>
+  </channel>
+  <channel id="ligue.1.plus.7.fr">
+    <display-name lang="fr">Ligue 1 Plus 7</display-name>
+  </channel>
+  <channel id="ligue.1.plus.8.fr">
+    <display-name lang="fr">Ligue 1 Plus 8</display-name>
+  </channel>
+  <channel id="ligue.1.plus.9.fr">
+    <display-name lang="fr">Ligue 1 Plus 9</display-name>
+  </channel>
+  <channel id="ligue.1.plus.10.fr">
+    <display-name lang="fr">Ligue 1 Plus 10</display-name>
+  </channel>
+  <channel id="eurosport.1.fr">
+    <display-name lang="fr">Eurosport 1 FR</display-name>
+  </channel>
+  <channel id="eurosport.2.fr">
+    <display-name lang="fr">Eurosport 2 FR</display-name>
+  </channel>
+  <channel id="infosport.plus.fr">
+    <display-name lang="fr">Infosport Plus</display-name>
+  </channel>
+  <channel id="eurosport.360.1.fr">
+    <display-name lang="fr">Eurosport 360 1</display-name>
+  </channel>
+  <channel id="eurosport.360.2.fr">
+    <display-name lang="fr">Eurosport 360 2</display-name>
+  </channel>
+  <channel id="eurosport.360.3.fr">
+    <display-name lang="fr">Eurosport 360 3</display-name>
+  </channel>
+  <channel id="eurosport.360.4.fr">
+    <display-name lang="fr">Eurosport 360 4</display-name>
+  </channel>
+  <channel id="eurosport.360.5.fr">
+    <display-name lang="fr">Eurosport 360 5</display-name>
+  </channel>
+  <channel id="eurosport.360.6.fr">
+    <display-name lang="fr">Eurosport 360 6</display-name>
+  </channel>
+  <channel id="eurosport.360.7.fr">
+    <display-name lang="fr">Eurosport 360 7</display-name>
+  </channel>
+  <channel id="eurosport.360.8.fr">
+    <display-name lang="fr">Eurosport 360 8</display-name>
+  </channel>
+  <channel id="eurosport.360.9.fr">
+    <display-name lang="fr">Eurosport 360 9</display-name>
+  </channel>
+  <channel id="eurosport.360.10.fr">
+    <display-name lang="fr">Eurosport 360 10</display-name>
+  </channel>
+  <channel id="eurosport.360.11.fr">
+    <display-name lang="fr">Eurosport 360 11</display-name>
+  </channel>
+  <channel id="eurosport.360.12.fr">
+    <display-name lang="fr">Eurosport 360 12</display-name>
+  </channel>
+  <channel id="eurosport.360.13.fr">
+    <display-name lang="fr">Eurosport 360 13</display-name>
+  </channel>
+  <channel id="eurosport.360.14.fr">
+    <display-name lang="fr">Eurosport 360 14</display-name>
+  </channel>
+  <channel id="eurosport.360.15.fr">
+    <display-name lang="fr">Eurosport 360 15</display-name>
+  </channel>
+  <channel id="eurosport.360.16.fr">
+    <display-name lang="fr">Eurosport 360 16</display-name>
+  </channel>
+  <channel id="canal.plus.sport.360.fr">
+    <display-name lang="fr">Canal Plus Sport 360</display-name>
+  </channel>
+  <channel id="canal.plus.formula.1.fr">
+    <display-name lang="fr">Canal Plus Formula 1</display-name>
+  </channel>
+  <channel id="rmc.sport.2.fr">
+    <display-name lang="fr">Rmc Sport 2</display-name>
+  </channel>
+  <channel id="golf.channel.fr">
+    <display-name lang="fr">Golf Channel FR</display-name>
+  </channel>
+  <channel id="l.equipe.21.fr">
+    <display-name lang="fr">L Equipe 21</display-name>
+  </channel>
+  <channel id="multi.sports.1.fr">
+    <display-name lang="fr">Multi Sports 1</display-name>
+  </channel>
+  <channel id="multi.sports.2.fr">
+    <display-name lang="fr">Multi Sports 2</display-name>
+  </channel>
+  <channel id="multi.sports.3.fr">
+    <display-name lang="fr">Multi Sports 3</display-name>
+  </channel>
+  <channel id="multi.sports.4.fr">
+    <display-name lang="fr">Multi Sports 4</display-name>
+  </channel>
+  <channel id="multi.sports.5.fr">
+    <display-name lang="fr">Multi Sports 5</display-name>
+  </channel>
+  <channel id="equidia.racing.1.fr">
+    <display-name lang="fr">Equidia Racing 1</display-name>
+  </channel>
+  <channel id="equidia.racing.2.fr">
+    <display-name lang="fr">Equidia Racing 2</display-name>
+  </channel>
+  <channel id="equidia.racing.3.fr">
+    <display-name lang="fr">Equidia Racing 3</display-name>
+  </channel>
+  <channel id="equidia.racing.4.fr">
+    <display-name lang="fr">Equidia Racing 4</display-name>
+  </channel>
+  <channel id="equidia.racing.5.fr">
+    <display-name lang="fr">Equidia Racing 5</display-name>
+  </channel>
+  <channel id="equidia.racing.6.fr">
+    <display-name lang="fr">Equidia Racing 6</display-name>
+  </channel>
+  <channel id="equidia.racing.7.fr">
+    <display-name lang="fr">Equidia Racing 7</display-name>
+  </channel>
+  <channel id="equidia.racing.8.fr">
+    <display-name lang="fr">Equidia Racing 8</display-name>
+  </channel>
+  <channel id="equidia.racing.galop.fr">
+    <display-name lang="fr">Equidia Racing Galop</display-name>
+  </channel>
+  <channel id="equidia.racing.mag.fr">
+    <display-name lang="fr">Equidia Racing Mag</display-name>
+  </channel>
+  <channel id="equidia.racing.trot.fr">
+    <display-name lang="fr">Equidia Racing Trot</display-name>
+  </channel>
+  <channel id="fight.box.fr">
+    <display-name lang="fr">Fight Box</display-name>
+  </channel>
+  <channel id="super.football.plus.af">
+    <display-name lang="en">Super Football Plus</display-name>
+  </channel>
+  <channel id="super.la.liga.af">
+    <display-name lang="en">Super La Liga</display-name>
+  </channel>
+  <channel id="super.premier.league.af">
+    <display-name lang="en">Super Premier League</display-name>
+  </channel>
+  <channel id="canal.plus.sport.1.af">
+    <display-name lang="fr">Canal Plus Sport 1 AF</display-name>
+  </channel>
+  <channel id="canal.plus.sport.2.af">
+    <display-name lang="fr">Canal Plus Sport 2 AF</display-name>
+  </channel>
+  <channel id="canal.plus.sport.3.af">
+    <display-name lang="fr">Canal Plus Sport 3 AF</display-name>
+  </channel>
+  <channel id="canal.plus.sport.4.af">
+    <display-name lang="fr">Canal Plus Sport 4 AF</display-name>
+  </channel>
+  <channel id="canal.plus.sport.5.af">
+    <display-name lang="fr">Canal Plus Sport 5 AF</display-name>
+  </channel>
+  <channel id="crtv.sports.af">
+    <display-name lang="fr">Crtv Sports</display-name>
+  </channel>
+  <channel id="nba.tv.af">
+    <display-name lang="en">Nba Tv AF</display-name>
+  </channel>
+  <channel id="canal.plus.sport.af">
+    <display-name lang="fr">Canal Plus Sport AF</display-name>
+  </channel>
+  <channel id="info.sport.afr">
+    <display-name lang="fr">Info Sport Afr</display-name>
+  </channel>
+  <channel id="w.sport.af">
+    <display-name lang="en">W Sport</display-name>
+  </channel>
+
+  <!-- 8K Sport On Air: Greece, Albania, Serbia, Bosnia & Croatia -->
+  <channel id="ant.sport.1.gr">
+    <display-name lang="el">Ant Sport 1</display-name>
+  </channel>
+  <channel id="ant.sport.2.gr">
+    <display-name lang="el">Ant Sport 2</display-name>
+  </channel>
+  <channel id="ant.sport.3.gr">
+    <display-name lang="el">Ant Sport 3</display-name>
+  </channel>
+  <channel id="nova.sports.prime.gr">
+    <display-name lang="el">Nova Sports Prime</display-name>
+  </channel>
+  <channel id="nova.sports.start.gr">
+    <display-name lang="el">Nova Sports Start</display-name>
+  </channel>
+  <channel id="nova.sports.news.gr">
+    <display-name lang="el">Nova Sports News</display-name>
+  </channel>
+  <channel id="nova.sports.premier.league.gr">
+    <display-name lang="el">Nova Sports Premier League</display-name>
+  </channel>
+  <channel id="ert.sports.1.gr">
+    <display-name lang="el">Ert Sports 1</display-name>
+  </channel>
+  <channel id="ert.sports.2.gr">
+    <display-name lang="el">Ert Sports 2</display-name>
+  </channel>
+  <channel id="nova.sports.1.gr">
+    <display-name lang="el">Nova Sports 1</display-name>
+  </channel>
+  <channel id="nova.sports.2.gr">
+    <display-name lang="el">Nova Sports 2</display-name>
+  </channel>
+  <channel id="nova.sports.3.gr">
+    <display-name lang="el">Nova Sports 3</display-name>
+  </channel>
+  <channel id="nova.sports.4.gr">
+    <display-name lang="el">Nova Sports 4</display-name>
+  </channel>
+  <channel id="nova.sports.5.gr">
+    <display-name lang="el">Nova Sports 5</display-name>
+  </channel>
+  <channel id="nova.sports.6.gr">
+    <display-name lang="el">Nova Sports 6</display-name>
+  </channel>
+  <channel id="nova.sports.24.gr">
+    <display-name lang="el">Nova Sports 24</display-name>
+  </channel>
+  <channel id="nova.extra.sports.1.gr">
+    <display-name lang="el">Nova Extra Sports 1</display-name>
+  </channel>
+  <channel id="nova.extra.sports.2.gr">
+    <display-name lang="el">Nova Extra Sports 2</display-name>
+  </channel>
+  <channel id="nova.extra.sports.3.gr">
+    <display-name lang="el">Nova Extra Sports 3</display-name>
+  </channel>
+  <channel id="nova.extra.sports.4.gr">
+    <display-name lang="el">Nova Extra Sports 4</display-name>
+  </channel>
+  <channel id="cosmote.sports.highlight.gr">
+    <display-name lang="el">Cosmote Sports Highlight</display-name>
+  </channel>
+  <channel id="cosmote.sports.1.gr">
+    <display-name lang="el">Cosmote Sports 1</display-name>
+  </channel>
+  <channel id="cosmote.sports.2.gr">
+    <display-name lang="el">Cosmote Sports 2</display-name>
+  </channel>
+  <channel id="cosmote.sports.3.gr">
+    <display-name lang="el">Cosmote Sports 3</display-name>
+  </channel>
+  <channel id="cosmote.sports.4.gr">
+    <display-name lang="el">Cosmote Sports 4</display-name>
+  </channel>
+  <channel id="cosmote.sports.5.gr">
+    <display-name lang="el">Cosmote Sports 5</display-name>
+  </channel>
+  <channel id="cosmote.sports.6.gr">
+    <display-name lang="el">Cosmote Sports 6</display-name>
+  </channel>
+  <channel id="cosmote.sports.7.gr">
+    <display-name lang="el">Cosmote Sports 7</display-name>
+  </channel>
+  <channel id="cosmote.sports.8.gr">
+    <display-name lang="el">Cosmote Sports 8</display-name>
+  </channel>
+  <channel id="cosmote.sports.9.gr">
+    <display-name lang="el">Cosmote Sports 9</display-name>
+  </channel>
+  <channel id="ginx.tv.sport.gr">
+    <display-name lang="en">Ginx Tv Sport</display-name>
+  </channel>
+  <channel id="eurosport.1.gr">
+    <display-name lang="el">Eurosport 1 GR</display-name>
+  </channel>
+  <channel id="eurosport.2.gr">
+    <display-name lang="el">Eurosport 2 GR</display-name>
+  </channel>
+  <channel id="super.sport.1.al">
+    <display-name lang="sq">Super Sport 1</display-name>
+  </channel>
+  <channel id="super.sport.2.al">
+    <display-name lang="sq">Super Sport 2</display-name>
+  </channel>
+  <channel id="super.sport.3.al">
+    <display-name lang="sq">Super Sport 3</display-name>
+  </channel>
+  <channel id="super.sport.4.al">
+    <display-name lang="sq">Super Sport 4</display-name>
+  </channel>
+  <channel id="super.sport.5.al">
+    <display-name lang="sq">Super Sport 5</display-name>
+  </channel>
+  <channel id="super.sport.6.al">
+    <display-name lang="sq">Super Sport 6</display-name>
+  </channel>
+  <channel id="super.sport.7.al">
+    <display-name lang="sq">Super Sport 7</display-name>
+  </channel>
+  <channel id="sr.arena.premium.1">
+    <display-name lang="sr">Sr Arena Premium 1</display-name>
+  </channel>
+  <channel id="sr.arena.premium.2">
+    <display-name lang="sr">Sr Arena Premium 2</display-name>
+  </channel>
+  <channel id="sr.arena.premium.3">
+    <display-name lang="sr">Sr Arena Premium 3</display-name>
+  </channel>
+  <channel id="sr.arena.sport.1">
+    <display-name lang="sr">Sr Arena Sport 1</display-name>
+  </channel>
+  <channel id="sr.arena.sport.2">
+    <display-name lang="sr">Sr Arena Sport 2</display-name>
+  </channel>
+  <channel id="sr.arena.sport.3">
+    <display-name lang="sr">Sr Arena Sport 3</display-name>
+  </channel>
+  <channel id="sr.arena.sport.4">
+    <display-name lang="sr">Sr Arena Sport 4</display-name>
+  </channel>
+  <channel id="sr.arena.sport.5">
+    <display-name lang="sr">Sr Arena Sport 5</display-name>
+  </channel>
+  <channel id="sr.arena.sport.6">
+    <display-name lang="sr">Sr Arena Sport 6</display-name>
+  </channel>
+  <channel id="sr.arena.sport.7">
+    <display-name lang="sr">Sr Arena Sport 7</display-name>
+  </channel>
+  <channel id="sr.arena.sport.8">
+    <display-name lang="sr">Sr Arena Sport 8</display-name>
+  </channel>
+  <channel id="sr.arena.sport.9">
+    <display-name lang="sr">Sr Arena Sport 9</display-name>
+  </channel>
+  <channel id="sr.arena.sport.10">
+    <display-name lang="sr">Sr Arena Sport 10</display-name>
+  </channel>
+  <channel id="sr.arena.esport">
+    <display-name lang="sr">Sr Arena Esport</display-name>
+  </channel>
+  <channel id="sr.arena.fight">
+    <display-name lang="sr">Sr Arena Fight</display-name>
+  </channel>
+  <channel id="sr.eurosport.1">
+    <display-name lang="sr">Sr Eurosport 1</display-name>
+  </channel>
+  <channel id="sr.eurosport.2">
+    <display-name lang="sr">Sr Eurosport 2</display-name>
+  </channel>
+  <channel id="bh.arena.premium.1">
+    <display-name lang="bs">Bh Arena Premium 1</display-name>
+  </channel>
+  <channel id="bh.arena.premium.2">
+    <display-name lang="bs">Bh Arena Premium 2</display-name>
+  </channel>
+  <channel id="bh.arena.premium.3">
+    <display-name lang="bs">Bh Arena Premium 3</display-name>
+  </channel>
+  <channel id="bh.arena.sport.1">
+    <display-name lang="bs">Bh Arena Sport 1</display-name>
+  </channel>
+  <channel id="bh.arena.sport.2">
+    <display-name lang="bs">Bh Arena Sport 2</display-name>
+  </channel>
+  <channel id="bh.arena.sport.3">
+    <display-name lang="bs">Bh Arena Sport 3</display-name>
+  </channel>
+  <channel id="bh.arena.sport.4">
+    <display-name lang="bs">Bh Arena Sport 4</display-name>
+  </channel>
+  <channel id="bh.arena.sport.5">
+    <display-name lang="bs">Bh Arena Sport 5</display-name>
+  </channel>
+  <channel id="bh.arena.sport.6">
+    <display-name lang="bs">Bh Arena Sport 6</display-name>
+  </channel>
+  <channel id="croatia.sport.feed">
+    <display-name lang="hr">Croatia Sport Feed</display-name>
   </channel>
 
   <!-- ===================================================================== -->
@@ -290,53 +1766,370 @@
     <desc lang="en">Team and event sports coverage.</desc>
   </programme>
 
-  <!-- 4K Relax Channels -->
-  <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="4k.relax.1">
-    <title lang="en">4K Ambient &amp; Relax Stream</title>
-    <desc lang="en">Ultra HD ambient scenery and relaxation broadcast.</desc>
+  <!-- Additional Non-Relax Channels (Dec 3 - Dec 5, 2026) -->
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.vsport">
+    <title lang="en">4K V SPORT Live</title>
+    <desc lang="en">Ultra HD live sports broadcast.</desc>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203180000 +0000" channel="4k.relax.1">
-    <title lang="en">4K Nature &amp; Chill</title>
-    <desc lang="en">Continuous 2160p ambient visuals.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.1">
-    <title lang="en">4K Relax 1 — Ambient Scenery</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.vsport">
+    <title lang="en">4K V SPORT Coverage &amp; Replays</title>
+    <desc lang="en">Ultra HD live events and replays.</desc>
   </programme>
 
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.2">
-    <title lang="en">4K Relax 2 — Scenery &amp; Soundscapes</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.eleven.sports">
+    <title lang="en">4K ELEVEN SPORTS Live</title>
+    <desc lang="en">Ultra HD sports feed and highlights.</desc>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.2">
-    <title lang="en">4K Relax 2 — Ambient Loop</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.3">
-    <title lang="en">4K Relax 3 — Nature &amp; Calm</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.3">
-    <title lang="en">4K Relax 3 — Ambient Loop</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.eleven.sports">
+    <title lang="en">4K ELEVEN SPORTS Coverage</title>
+    <desc lang="en">Scheduled Ultra HD sports programming.</desc>
   </programme>
 
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.4">
-    <title lang="en">4K Relax 4 — Horizons</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.eleven.sports.1">
+    <title lang="en">4K ELEVEN SPORTS 1 Live</title>
+    <desc lang="en">Ultra HD sports broadcast 1.</desc>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.4">
-    <title lang="en">4K Relax 4 — Ambient Loop</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.eleven.sports.1">
+    <title lang="en">4K ELEVEN SPORTS 1 Coverage</title>
+    <desc lang="en">Ultra HD events and replays.</desc>
   </programme>
 
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.5">
-    <title lang="en">4K Relax 5 — Tranquil Loops</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.yes.sport.5">
+    <title lang="en">4K YES SPORT 5 Live</title>
+    <desc lang="en">Ultra HD international sports coverage.</desc>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.5">
-    <title lang="en">4K Relax 5 — Ambient Loop</title>
-    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.yes.sport.5">
+    <title lang="en">4K YES SPORT 5 Coverage</title>
+    <desc lang="en">Ultra HD sports programming and highlights.</desc>
   </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.tnt.sports">
+    <title lang="en">4K TNT SPORTS Live</title>
+    <desc lang="en">Ultra HD live sports events.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.tnt.sports">
+    <title lang="en">4K TNT SPORTS Coverage</title>
+    <desc lang="en">Ultra HD sports events and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.sky.sports">
+    <title lang="en">4K SKY SPORTS Live</title>
+    <desc lang="en">Ultra HD live sports coverage.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.sky.sports">
+    <title lang="en">4K SKY SPORTS Coverage</title>
+    <desc lang="en">Ultra HD live sport and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.sky.sport">
+    <title lang="en">4K SKY SPORT Live</title>
+    <desc lang="en">Ultra HD sports feed.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.sky.sport">
+    <title lang="en">4K SKY SPORT Coverage</title>
+    <desc lang="en">Ultra HD sports coverage and highlights.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.now.sports.premier.league">
+    <title lang="en">4K NOW SPORTS PREMIER LEAGUE</title>
+    <desc lang="en">Ultra HD football coverage, build-up, and replays.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.now.sports.premier.league">
+    <title lang="en">4K NOW SPORTS PREMIER LEAGUE Coverage</title>
+    <desc lang="en">Ultra HD football fixtures and analysis.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.bein">
+    <title lang="en">4K BEIN 4K Live</title>
+    <desc lang="en">Ultra HD international sports coverage.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.bein">
+    <title lang="en">4K BEIN 4K Coverage</title>
+    <desc lang="en">Ultra HD live matches and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.ziggo.sport">
+    <title lang="en">4K ZIGGO SPORT Live</title>
+    <desc lang="en">Ultra HD football, motorsport, and sports feed.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.ziggo.sport">
+    <title lang="en">4K ZIGGO SPORT Coverage</title>
+    <desc lang="en">Ultra HD sports events and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.espn">
+    <title lang="en">4K ESPN Live</title>
+    <desc lang="en">Ultra HD live sports broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.espn">
+    <title lang="en">4K ESPN Coverage</title>
+    <desc lang="en">Ultra HD live events, studio shows, and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.sportsnet.360">
+    <title lang="en">4K SPORTSNET 360 Live</title>
+    <desc lang="en">Ultra HD sports coverage.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.sportsnet.360">
+    <title lang="en">4K SPORTSNET 360 Coverage</title>
+    <desc lang="en">Ultra HD sports events and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.la.1">
+    <title lang="es">4K LA 1</title>
+    <desc lang="es">Programación en Ultra HD de La 1.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.la.1">
+    <title lang="es">4K LA 1 — Programación Continua</title>
+    <desc lang="es">Emisión en Ultra HD.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.canal.decasa">
+    <title lang="es">4K CANAL DECASA</title>
+    <desc lang="es">Hogar, estilo de vida y decoración en 4K.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.canal.decasa">
+    <title lang="es">4K CANAL DECASA — Programación</title>
+    <desc lang="es">Programas de hogar y estilo en Ultra HD.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.odisea">
+    <title lang="es">4K ODISEA</title>
+    <desc lang="es">Documentales y exploración en 4K.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.odisea">
+    <title lang="es">4K ODISEA — Documentales</title>
+    <desc lang="es">Documentales en Ultra HD.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.irib">
+    <title lang="en">4K IRIB Broadcast</title>
+    <desc lang="en">Ultra HD television broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.irib">
+    <title lang="en">4K IRIB Programming</title>
+    <desc lang="en">Scheduled 4K broadcast feed.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.bloomberg.plus">
+    <title lang="en">4K BLOOMBERG Plus</title>
+    <desc lang="en">Global markets, business news, and analysis in 4K.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.bloomberg.plus">
+    <title lang="en">4K BLOOMBERG Plus Coverage</title>
+    <desc lang="en">Financial news and market briefings.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.home">
+    <title lang="en">4K HOME</title>
+    <desc lang="en">Home living, interiors, and lifestyle in Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.home">
+    <title lang="en">4K HOME Programming</title>
+    <desc lang="en">Ultra HD home and lifestyle programming.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.qvc">
+    <title lang="en">4K QVC Live</title>
+    <desc lang="en">Live shopping and product showcases in 4K.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.qvc">
+    <title lang="en">4K QVC Broadcast</title>
+    <desc lang="en">Ultra HD shopping broadcast.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.decasa">
+    <title lang="es">4K DECASA</title>
+    <desc lang="es">Hogar y decoración en Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.decasa">
+    <title lang="es">4K DECASA — Programación</title>
+    <desc lang="es">Emisión en 4K.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.cocina">
+    <title lang="es">4K COCINA</title>
+    <desc lang="es">Gastronomía y recetas en Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.cocina">
+    <title lang="es">4K COCINA — Programación</title>
+    <desc lang="es">Programas culinarios en 4K.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.museum">
+    <title lang="en">4K MUSEUM</title>
+    <desc lang="en">Art, culture, and exhibitions in Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.museum">
+    <title lang="en">4K MUSEUM Showcase</title>
+    <desc lang="en">Ultra HD cultural and artistic programming.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.slow">
+    <title lang="en">4K SLOW</title>
+    <desc lang="en">Slow-paced Ultra HD visual journeys.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.slow">
+    <title lang="en">4K SLOW Broadcast</title>
+    <desc lang="en">Ultra HD visual programming.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.love.nature">
+    <title lang="en">4K LOVE NATURE</title>
+    <desc lang="en">Wildlife and natural history in Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.love.nature">
+    <title lang="en">4K LOVE NATURE Wildlife</title>
+    <desc lang="en">Ultra HD nature documentaries.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.tf1">
+    <title lang="fr">4K TF1</title>
+    <desc lang="fr">Programmes de TF1 en Ultra HD.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.tf1">
+    <title lang="fr">4K TF1 — Soirée et Programmes</title>
+    <desc lang="fr">Diffusion en 4K.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.1">
+    <title lang="it">4K SKY PRIMAFILA 1</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.2">
+    <title lang="it">4K SKY PRIMAFILA 2</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.3">
+    <title lang="it">4K SKY PRIMAFILA 3</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.4">
+    <title lang="it">4K SKY PRIMAFILA 4</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.5">
+    <title lang="it">4K SKY PRIMAFILA 5</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.6">
+    <title lang="it">4K SKY PRIMAFILA 6</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.7">
+    <title lang="it">4K SKY PRIMAFILA 7</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.8">
+    <title lang="it">4K SKY PRIMAFILA 8</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.9">
+    <title lang="it">4K SKY PRIMAFILA 9</title>
+    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
+  </programme>
+
+  <!-- UK Sport & Sky Witness -->
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.news.uk">
+    <title lang="en">Sky Sports News</title>
+    <desc lang="en">Rolling sports news, breaking updates, and transfer coverage.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.cricket.uk">
+    <title lang="en">Sky Sports Cricket</title>
+    <desc lang="en">Live international and domestic cricket coverage.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.action.uk">
+    <title lang="en">Sky Sports Action</title>
+    <desc lang="en">Live rugby, NFL, combat sport, and action highlights.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.golf.uk">
+    <title lang="en">Sky Sports Golf</title>
+    <desc lang="en">Live golf tournaments, features, and replays.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.mix.uk">
+    <title lang="en">Sky Sports Mix</title>
+    <desc lang="en">Multi-sport features, documentaries, and live events.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.plus.uk">
+    <title lang="en">Sky Sports+</title>
+    <desc lang="en">Additional live event streams and multi-feed coverage.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.racing.uk">
+    <title lang="en">Sky Sports Racing</title>
+    <desc lang="en">Live horse racing meetings and analysis.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.tennis.uk">
+    <title lang="en">Sky Sports Tennis</title>
+    <desc lang="en">Live ATP and WTA tour coverage and replays.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.witness.uk">
+    <title lang="en">Sky Witness</title>
+    <desc lang="en">Drama series and entertainment programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.1.uk">
+    <title lang="en">TNT Sports 1</title>
+    <desc lang="en">Live football, rugby, UFC, and sports coverage.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.2.uk">
+    <title lang="en">TNT Sports 2</title>
+    <desc lang="en">Live sports events, MotoGP, and replays.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.3.uk">
+    <title lang="en">TNT Sports 3</title>
+    <desc lang="en">Additional live sports coverage and event feed.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.4.uk">
+    <title lang="en">TNT Sports 4</title>
+    <desc lang="en">Additional live sports coverage and event feed.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.football.uk">
+    <title lang="en">Sky Sports Football</title>
+    <desc lang="en">EFL, Scottish Premiership, and international football.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="premier.sport.1.uk">
+    <title lang="en">Premier Sports 1</title>
+    <desc lang="en">Live football, ice hockey, rugby, and sports coverage.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="premier.sport.2.uk">
+    <title lang="en">Premier Sports 2</title>
+    <desc lang="en">Live sports coverage and replays.</desc>
+  </programme>
+
+  <!-- Generic Coverage Blocks for Remaining International & Specialty Channels -->
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.1.sg"><title lang="en">Hub Premier 1 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.2.sg"><title lang="en">Hub Premier 2 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.3.sg"><title lang="en">Hub Premier 3 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.4.sg"><title lang="en">Hub Premier 4 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.5.sg"><title lang="en">Hub Premier 5 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.6.sg"><title lang="en">Hub Premier 6 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.7.sg"><title lang="en">Hub Premier 7 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.8.sg"><title lang="en">Hub Premier 8 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.9.sg"><title lang="en">Hub Premier 9 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.10.sg"><title lang="en">Hub Premier 10 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.11.sg"><title lang="en">Hub Premier 11 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.1.sg"><title lang="en">Hub beIN Sports 1</title><desc lang="en">Live international sports and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.2.sg"><title lang="en">Hub beIN Sports 2</title><desc lang="en">Live international sports and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.3.sg"><title lang="en">Hub beIN Sports 3</title><desc lang="en">Live international sports and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.4.sg"><title lang="en">Hub beIN Sports 4</title><desc lang="en">Live international sports and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.5.sg"><title lang="en">Hub beIN Sports 5</title><desc lang="en">Live international sports and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.1.sg"><title lang="en">Hub Sports 1</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.2.sg"><title lang="en">Hub Sports 2</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.3.sg"><title lang="en">Hub Sports 3</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.4.sg"><title lang="en">Hub Sports 4</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.5.sg"><title lang="en">Hub Sports 5</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.6.sg"><title lang="en">Hub Sports 6</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.7.sg"><title lang="en">Hub Sports 7</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.8.sg"><title lang="en">Hub Sports 8</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.premier.league.nz"><title lang="en">Sky Sport Premier League NZ</title><desc lang="en">Premier League coverage and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.select.nz"><title lang="en">Sky Sport Select NZ</title><desc lang="en">Featured sports coverage and replays.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.espn.1.nz"><title lang="en">Sky ESPN 1 NZ</title><desc lang="en">International sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.espn.2.nz"><title lang="en">Sky ESPN 2 NZ</title><desc lang="en">International sports coverage.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.1.nz"><title lang="en">Sky Sport 1 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.2.nz"><title lang="en">Sky Sport 2 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.3.nz"><title lang="en">Sky Sport 3 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.4.nz"><title lang="en">Sky Sport 4 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.5.nz"><title lang="en">Sky Sport 5 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.6.nz"><title lang="en">Sky Sport 6 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.7.nz"><title lang="en">Sky Sport 7 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.9.nz"><title lang="en">Sky Sport 9 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
 </tv>
