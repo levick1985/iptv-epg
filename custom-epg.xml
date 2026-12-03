@@ -1,9 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv date="20261203110100 +0000" generator-info-name="Custom-EPG-Complete">
+<tv date="20261203112700 +0000" generator-info-name="Custom-EPG-Complete">
   <!-- ===================================================================== -->
-  <!-- CHANNELS (NON-RELAX LIVE TV)                                          -->
+  <!-- CHANNELS (UK GENERAL & NON-RELAX LIVE TV)                            -->
   <!-- ===================================================================== -->
+
+  <!-- UK General Channels -->
+  <channel id="bbc.one.uk">
+    <display-name lang="en">BBC One</display-name>
+  </channel>
+  <channel id="bbc.two.uk">
+    <display-name lang="en">BBC Two</display-name>
+  </channel>
+  <channel id="itv1.uk">
+    <display-name lang="en">ITV1</display-name>
+  </channel>
+  <channel id="channel4.uk">
+    <display-name lang="en">Channel 4</display-name>
+  </channel>
+  <channel id="channel5.uk">
+    <display-name lang="en">Channel 5</display-name>
+  </channel>
+  <channel id="bbc.three.uk">
+    <display-name lang="en">BBC Three</display-name>
+  </channel>
+  <channel id="bbc.four.uk">
+    <display-name lang="en">BBC Four</display-name>
+  </channel>
+  <channel id="itv2.uk">
+    <display-name lang="en">ITV2</display-name>
+  </channel>
+  <channel id="itv3.uk">
+    <display-name lang="en">ITV3</display-name>
+  </channel>
+  <channel id="itv4.uk">
+    <display-name lang="en">ITV4</display-name>
+  </channel>
+  <channel id="e4.uk">
+    <display-name lang="en">E4</display-name>
+  </channel>
+  <channel id="more4.uk">
+    <display-name lang="en">More4</display-name>
+  </channel>
+  <channel id="film4.uk">
+    <display-name lang="en">Film4</display-name>
+  </channel>
+  <channel id="sky.mix.uk">
+    <display-name lang="en">Sky Mix</display-name>
+  </channel>
+  <channel id="sky.one.uk">
+    <display-name lang="en">Sky One</display-name>
+  </channel>
+  <channel id="sky.atlantic.uk">
+    <display-name lang="en">Sky Atlantic</display-name>
+  </channel>
+  <channel id="sky.arts.uk">
+    <display-name lang="en">Sky Arts</display-name>
+  </channel>
+  <channel id="u.and.dave.uk">
+    <display-name lang="en">U&amp;Dave</display-name>
+  </channel>
+  <channel id="u.and.drama.uk">
+    <display-name lang="en">U&amp;Drama</display-name>
+  </channel>
+  <channel id="u.and.w.uk">
+    <display-name lang="en">U&amp;W</display-name>
+  </channel>
+  <channel id="u.and.yesterday.uk">
+    <display-name lang="en">U&amp;Yesterday</display-name>
+  </channel>
+  <channel id="u.and.gold.uk">
+    <display-name lang="en">U&amp;Gold</display-name>
+  </channel>
+  <channel id="u.and.alibi.uk">
+    <display-name lang="en">U&amp;Alibi</display-name>
+  </channel>
+  <channel id="comedy.central.uk">
+    <display-name lang="en">Comedy Central</display-name>
+  </channel>
 
   <!-- Existing Verified UK Sports & 4K -->
   <channel id="tntultimate.uk">
@@ -1561,6 +1635,104 @@
   <!-- PROGRAMMES                                                            -->
   <!-- ===================================================================== -->
 
+  <!-- UK General Programmes (Dec 3 - Dec 5, 2026) -->
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="bbc.one.uk">
+    <title lang="en">BBC One</title>
+    <desc lang="en">UK flagship television programming, news, drama, and entertainment.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="bbc.two.uk">
+    <title lang="en">BBC Two</title>
+    <desc lang="en">UK documentaries, factual series, comedy, and drama.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="itv1.uk">
+    <title lang="en">ITV1</title>
+    <desc lang="en">UK entertainment, drama, news, and live programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="channel4.uk">
+    <title lang="en">Channel 4</title>
+    <desc lang="en">UK entertainment, factual, comedy, and drama programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="channel5.uk">
+    <title lang="en">Channel 5</title>
+    <desc lang="en">UK entertainment, drama, factual, and lifestyle shows.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="bbc.three.uk">
+    <title lang="en">BBC Three</title>
+    <desc lang="en">Drama, comedy, and factual programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="bbc.four.uk">
+    <title lang="en">BBC Four</title>
+    <desc lang="en">Arts, music, history, and international factual programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="itv2.uk">
+    <title lang="en">ITV2</title>
+    <desc lang="en">Entertainment, reality, comedy, and movies.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="itv3.uk">
+    <title lang="en">ITV3</title>
+    <desc lang="en">Classic British drama and mystery series.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="itv4.uk">
+    <title lang="en">ITV4</title>
+    <desc lang="en">Action, drama, motorsport, and classic entertainment.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="e4.uk">
+    <title lang="en">E4</title>
+    <desc lang="en">Comedy, drama, and entertainment series.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="more4.uk">
+    <title lang="en">More4</title>
+    <desc lang="en">Factual, documentary, lifestyle, and drama programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="film4.uk">
+    <title lang="en">Film4</title>
+    <desc lang="en">UK and international cinema broadcasts.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.mix.uk">
+    <title lang="en">Sky Mix</title>
+    <desc lang="en">Entertainment, comedy, and factual shows.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.one.uk">
+    <title lang="en">Sky One</title>
+    <desc lang="en">General entertainment, comedy, and factual series.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.atlantic.uk">
+    <title lang="en">Sky Atlantic</title>
+    <desc lang="en">Drama and series programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.arts.uk">
+    <title lang="en">Sky Arts</title>
+    <desc lang="en">Arts, music, performance, and cultural programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.dave.uk">
+    <title lang="en">U&amp;Dave</title>
+    <desc lang="en">UK comedy, panel shows, and entertainment.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.drama.uk">
+    <title lang="en">U&amp;Drama</title>
+    <desc lang="en">Drama series and period programming.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.w.uk">
+    <title lang="en">U&amp;W</title>
+    <desc lang="en">Entertainment, lifestyle, and drama series.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.yesterday.uk">
+    <title lang="en">U&amp;Yesterday</title>
+    <desc lang="en">History, heritage, and factual documentaries.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.gold.uk">
+    <title lang="en">U&amp;Gold</title>
+    <desc lang="en">Classic British comedy and entertainment.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="u.and.alibi.uk">
+    <title lang="en">U&amp;Alibi</title>
+    <desc lang="en">Crime drama and detective series.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="comedy.central.uk">
+    <title lang="en">Comedy Central</title>
+    <desc lang="en">Comedy series and stand-up specials.</desc>
+  </programme>
+
   <!-- TNT Sports Ultimate -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="tntultimate.uk">
     <title lang="en">TNT Sports Ultimate Live</title>
@@ -1766,7 +1938,7 @@
     <desc lang="en">Team and event sports coverage.</desc>
   </programme>
 
-  <!-- Additional Non-Relax Channels (Dec 3 - Dec 5, 2026) -->
+  <!-- Additional 4K UHD & General Channels (Dec 3 - Dec 5, 2026) -->
   <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.vsport">
     <title lang="en">4K V SPORT Live</title>
     <desc lang="en">Ultra HD live sports broadcast.</desc>
@@ -1897,239 +2069,4 @@
     <title lang="es">4K ODISEA</title>
     <desc lang="es">Documentales y exploración en 4K.</desc>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.odisea">
-    <title lang="es">4K ODISEA — Documentales</title>
-    <desc lang="es">Documentales en Ultra HD.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.irib">
-    <title lang="en">4K IRIB Broadcast</title>
-    <desc lang="en">Ultra HD television broadcast.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.irib">
-    <title lang="en">4K IRIB Programming</title>
-    <desc lang="en">Scheduled 4K broadcast feed.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.bloomberg.plus">
-    <title lang="en">4K BLOOMBERG Plus</title>
-    <desc lang="en">Global markets, business news, and analysis in 4K.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.bloomberg.plus">
-    <title lang="en">4K BLOOMBERG Plus Coverage</title>
-    <desc lang="en">Financial news and market briefings.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.home">
-    <title lang="en">4K HOME</title>
-    <desc lang="en">Home living, interiors, and lifestyle in Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.home">
-    <title lang="en">4K HOME Programming</title>
-    <desc lang="en">Ultra HD home and lifestyle programming.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.qvc">
-    <title lang="en">4K QVC Live</title>
-    <desc lang="en">Live shopping and product showcases in 4K.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.qvc">
-    <title lang="en">4K QVC Broadcast</title>
-    <desc lang="en">Ultra HD shopping broadcast.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.decasa">
-    <title lang="es">4K DECASA</title>
-    <desc lang="es">Hogar y decoración en Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.decasa">
-    <title lang="es">4K DECASA — Programación</title>
-    <desc lang="es">Emisión en 4K.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.cocina">
-    <title lang="es">4K COCINA</title>
-    <desc lang="es">Gastronomía y recetas en Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.cocina">
-    <title lang="es">4K COCINA — Programación</title>
-    <desc lang="es">Programas culinarios en 4K.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.museum">
-    <title lang="en">4K MUSEUM</title>
-    <desc lang="en">Art, culture, and exhibitions in Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.museum">
-    <title lang="en">4K MUSEUM Showcase</title>
-    <desc lang="en">Ultra HD cultural and artistic programming.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.slow">
-    <title lang="en">4K SLOW</title>
-    <desc lang="en">Slow-paced Ultra HD visual journeys.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.slow">
-    <title lang="en">4K SLOW Broadcast</title>
-    <desc lang="en">Ultra HD visual programming.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.love.nature">
-    <title lang="en">4K LOVE NATURE</title>
-    <desc lang="en">Wildlife and natural history in Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.love.nature">
-    <title lang="en">4K LOVE NATURE Wildlife</title>
-    <desc lang="en">Ultra HD nature documentaries.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.tf1">
-    <title lang="fr">4K TF1</title>
-    <desc lang="fr">Programmes de TF1 en Ultra HD.</desc>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.tf1">
-    <title lang="fr">4K TF1 — Soirée et Programmes</title>
-    <desc lang="fr">Diffusion en 4K.</desc>
-  </programme>
-
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.1">
-    <title lang="it">4K SKY PRIMAFILA 1</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.2">
-    <title lang="it">4K SKY PRIMAFILA 2</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.3">
-    <title lang="it">4K SKY PRIMAFILA 3</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.4">
-    <title lang="it">4K SKY PRIMAFILA 4</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.5">
-    <title lang="it">4K SKY PRIMAFILA 5</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.6">
-    <title lang="it">4K SKY PRIMAFILA 6</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.7">
-    <title lang="it">4K SKY PRIMAFILA 7</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.8">
-    <title lang="it">4K SKY PRIMAFILA 8</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="4k.sky.primafila.9">
-    <title lang="it">4K SKY PRIMAFILA 9</title>
-    <desc lang="it">Programmazione on-demand ed eventi in 4K.</desc>
-  </programme>
-
-  <!-- UK Sport & Sky Witness -->
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.news.uk">
-    <title lang="en">Sky Sports News</title>
-    <desc lang="en">Rolling sports news, breaking updates, and transfer coverage.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.cricket.uk">
-    <title lang="en">Sky Sports Cricket</title>
-    <desc lang="en">Live international and domestic cricket coverage.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.action.uk">
-    <title lang="en">Sky Sports Action</title>
-    <desc lang="en">Live rugby, NFL, combat sport, and action highlights.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.golf.uk">
-    <title lang="en">Sky Sports Golf</title>
-    <desc lang="en">Live golf tournaments, features, and replays.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.mix.uk">
-    <title lang="en">Sky Sports Mix</title>
-    <desc lang="en">Multi-sport features, documentaries, and live events.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.plus.uk">
-    <title lang="en">Sky Sports+</title>
-    <desc lang="en">Additional live event streams and multi-feed coverage.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.racing.uk">
-    <title lang="en">Sky Sports Racing</title>
-    <desc lang="en">Live horse racing meetings and analysis.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.tennis.uk">
-    <title lang="en">Sky Sports Tennis</title>
-    <desc lang="en">Live ATP and WTA tour coverage and replays.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.witness.uk">
-    <title lang="en">Sky Witness</title>
-    <desc lang="en">Drama series and entertainment programming.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.1.uk">
-    <title lang="en">TNT Sports 1</title>
-    <desc lang="en">Live football, rugby, UFC, and sports coverage.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.2.uk">
-    <title lang="en">TNT Sports 2</title>
-    <desc lang="en">Live sports events, MotoGP, and replays.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.3.uk">
-    <title lang="en">TNT Sports 3</title>
-    <desc lang="en">Additional live sports coverage and event feed.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="tnt.sport.4.uk">
-    <title lang="en">TNT Sports 4</title>
-    <desc lang="en">Additional live sports coverage and event feed.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.football.uk">
-    <title lang="en">Sky Sports Football</title>
-    <desc lang="en">EFL, Scottish Premiership, and international football.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="premier.sport.1.uk">
-    <title lang="en">Premier Sports 1</title>
-    <desc lang="en">Live football, ice hockey, rugby, and sports coverage.</desc>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="premier.sport.2.uk">
-    <title lang="en">Premier Sports 2</title>
-    <desc lang="en">Live sports coverage and replays.</desc>
-  </programme>
-
-  <!-- Generic Coverage Blocks for Remaining International & Specialty Channels -->
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.1.sg"><title lang="en">Hub Premier 1 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.2.sg"><title lang="en">Hub Premier 2 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.3.sg"><title lang="en">Hub Premier 3 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.4.sg"><title lang="en">Hub Premier 4 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.5.sg"><title lang="en">Hub Premier 5 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.6.sg"><title lang="en">Hub Premier 6 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.7.sg"><title lang="en">Hub Premier 7 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.8.sg"><title lang="en">Hub Premier 8 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.9.sg"><title lang="en">Hub Premier 9 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.10.sg"><title lang="en">Hub Premier 10 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.premier.11.sg"><title lang="en">Hub Premier 11 Live &amp; Replays</title><desc lang="en">Live football and sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.1.sg"><title lang="en">Hub beIN Sports 1</title><desc lang="en">Live international sports and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.2.sg"><title lang="en">Hub beIN Sports 2</title><desc lang="en">Live international sports and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.3.sg"><title lang="en">Hub beIN Sports 3</title><desc lang="en">Live international sports and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.4.sg"><title lang="en">Hub beIN Sports 4</title><desc lang="en">Live international sports and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.bein.sports.5.sg"><title lang="en">Hub beIN Sports 5</title><desc lang="en">Live international sports and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.1.sg"><title lang="en">Hub Sports 1</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.2.sg"><title lang="en">Hub Sports 2</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.3.sg"><title lang="en">Hub Sports 3</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.4.sg"><title lang="en">Hub Sports 4</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.5.sg"><title lang="en">Hub Sports 5</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.6.sg"><title lang="en">Hub Sports 6</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.7.sg"><title lang="en">Hub Sports 7</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="hub.sports.8.sg"><title lang="en">Hub Sports 8</title><desc lang="en">Multi-sport live broadcasts and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.premier.league.nz"><title lang="en">Sky Sport Premier League NZ</title><desc lang="en">Premier League coverage and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.select.nz"><title lang="en">Sky Sport Select NZ</title><desc lang="en">Featured sports coverage and replays.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.espn.1.nz"><title lang="en">Sky ESPN 1 NZ</title><desc lang="en">International sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.espn.2.nz"><title lang="en">Sky ESPN 2 NZ</title><desc lang="en">International sports coverage.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.1.nz"><title lang="en">Sky Sport 1 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.2.nz"><title lang="en">Sky Sport 2 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.3.nz"><title lang="en">Sky Sport 3 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.4.nz"><title lang="en">Sky Sport 4 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.5.nz"><title lang="en">Sky Sport 5 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.6.nz"><title lang="en">Sky Sport 6 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.7.nz"><title lang="en">Sky Sport 7 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-  <programme start="20261203100000 +0000" stop="20261205100000 +0000" channel="sky.sport.9.nz"><title lang="en">Sky Sport 9 NZ</title><desc lang="en">Live sport and highlights.</desc></programme>
-</tv>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.odisea
