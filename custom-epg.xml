@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv date="20261203103000 +0000" generator-info-name="Custom-EPG">
+  <channel id="tntultimate.uk">
+    <display-name>TNT Sports Ultimate</display-name>
+  </channel>
+  <channel id="skysportsmainevent.uk">
+    <display-name>Sky Sports Main Event</display-name>
+  </channel>
+  <channel id="skysportspremierleague.uk">
+    <display-name>Sky Sports Premier League</display-name>
+  </channel>
+  <channel id="skysportsf1.uk">
+    <display-name>Sky Sports F1</display-name>
+  </channel>
+  <channel id="skysportsdarts.uk">
+    <display-name>Sky Sports Darts</display-name>
+  </channel>
+  <channel id="4k.relax.1">
+    <display-name>4K RELAX 1 3840P</display-name>
+  </channel>
+  <channel id="dazn.boxing.1">
+    <display-name>DAZN Boxing TV 1</display-name>
+  </channel>
+
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="tntultimate.uk">
+    <title lang="en">TNT Sports Ultimate Live</title>
+    <desc lang="en">Live sports coverage and highlights.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="skysportsmainevent.uk">
+    <title lang="en">Sky Sports Main Event Live</title>
+    <desc lang="en">Featured live sporting events.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="skysportspremierleague.uk">
+    <title lang="en">Sky Sports Premier League</title>
+    <desc lang="en">Premier League coverage, build-up, and analysis.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="skysportsf1.uk">
+    <title lang="en">Sky Sports F1</title>
+    <desc lang="en">Formula 1 sessions, features, and archive races.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="skysportsdarts.uk">
+    <title lang="en">Sky Sports Darts</title>
+    <desc lang="en">Live darts tournaments and coverage.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="4k.relax.1">
+    <title lang="en">4K Ambient &amp; Relax Stream</title>
+    <desc lang="en">24/7 Ultra HD ambient scenery and relaxation broadcast.</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261210000000 +0000" channel="dazn.boxing.1">
+    <title lang="en">DAZN Boxing Live &amp; Replays</title>
+    <desc lang="en">Live fight night coverage, press conferences, and classic bout replays.</desc>
+  </programme>
+</tv>
