@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv generator-info-name="Custom-EPG">
+<tv date="20261203105000 +0000" generator-info-name="Custom-EPG">
+  <!-- ===================================================================== -->
+  <!-- CHANNELS                                                              -->
+  <!-- ===================================================================== -->
+
+  <!-- Verified UK Sports & 4K -->
   <channel id="tntultimate.uk">
     <display-name lang="en">TNT Sports Ultimate</display-name>
   </channel>
@@ -16,13 +21,71 @@
   <channel id="skysportsdarts.uk">
     <display-name lang="en">Sky Sports Darts</display-name>
   </channel>
-  <channel id="4k.relax.1">
-    <display-name lang="en">4K RELAX 1 3840P</display-name>
+
+  <!-- 4K & Specialty Sports -->
+  <channel id="4k.vsport.plus">
+    <display-name lang="en">4K V SPORT Plus</display-name>
+  </channel>
+  <channel id="4k.eleven">
+    <display-name lang="en">4K ELEVEN</display-name>
+  </channel>
+  <channel id="super.football">
+    <display-name lang="en">Super Football</display-name>
+  </channel>
+
+  <!-- DAZN Boxing & Matchroom -->
+  <channel id="dazn.matchroom.boxing">
+    <display-name lang="en">Dazn Matchroom Boxing</display-name>
   </channel>
   <channel id="dazn.boxing.1">
     <display-name lang="en">DAZN Boxing TV 1</display-name>
   </channel>
+  <channel id="dazn.boxing.2">
+    <display-name lang="en">DAZN Boxing TV 2</display-name>
+  </channel>
+  <channel id="dazn.boxing.3">
+    <display-name lang="en">DAZN Boxing TV 3</display-name>
+  </channel>
+  <channel id="dazn.boxing.4">
+    <display-name lang="en">DAZN Boxing TV 4</display-name>
+  </channel>
 
+  <!-- Canal Plus Extra PPV & My Team Sports -->
+  <channel id="canal.plus.extra.8.ppv">
+    <display-name lang="en">Canal Plus Extra 8 Ppv</display-name>
+  </channel>
+  <channel id="canal.plus.extra.9.ppv">
+    <display-name lang="en">Canal Plus Extra 9 Ppv</display-name>
+  </channel>
+  <channel id="sport.my.team.1">
+    <display-name lang="en">Sport 1 My Team Tv</display-name>
+  </channel>
+  <channel id="sport.my.team.2">
+    <display-name lang="en">Sport 2 My Team Tv</display-name>
+  </channel>
+
+  <!-- 4K Relax Channels -->
+  <channel id="4k.relax.1">
+    <display-name lang="en">4K RELAX 1 3840P</display-name>
+  </channel>
+  <channel id="4k.relax.2">
+    <display-name lang="en">4K RELAX 2 3840P</display-name>
+  </channel>
+  <channel id="4k.relax.3">
+    <display-name lang="en">4K RELAX 3 3840P</display-name>
+  </channel>
+  <channel id="4k.relax.4">
+    <display-name lang="en">4K RELAX 4 3840P</display-name>
+  </channel>
+  <channel id="4k.relax.5">
+    <display-name lang="en">4K RELAX 5 3840P</display-name>
+  </channel>
+
+  <!-- ===================================================================== -->
+  <!-- PROGRAMMES                                                            -->
+  <!-- ===================================================================== -->
+
+  <!-- TNT Sports Ultimate -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="tntultimate.uk">
     <title lang="en">TNT Sports Ultimate Live</title>
     <desc lang="en">Live sports coverage and highlights.</desc>
@@ -31,7 +94,16 @@
     <title lang="en">TNT Sports Ultimate Replay</title>
     <desc lang="en">Featured UHD sports replay.</desc>
   </programme>
+  <programme start="20261203180000 +0000" stop="20261204100000 +0000" channel="tntultimate.uk">
+    <title lang="en">TNT Sports Ultimate Evening &amp; Overnight</title>
+    <desc lang="en">Evening live events, highlights, and overnight repeats.</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261205100000 +0000" channel="tntultimate.uk">
+    <title lang="en">TNT Sports Ultimate Coverage</title>
+    <desc lang="en">Scheduled live sports and UHD replays.</desc>
+  </programme>
 
+  <!-- Sky Sports Main Event -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="skysportsmainevent.uk">
     <title lang="en">Sky Sports Main Event Live</title>
     <desc lang="en">Featured live sporting events.</desc>
@@ -40,7 +112,16 @@
     <title lang="en">Sky Sports News &amp; Live Coverage</title>
     <desc lang="en">Live studio build-up and event coverage.</desc>
   </programme>
+  <programme start="20261203180000 +0000" stop="20261204100000 +0000" channel="skysportsmainevent.uk">
+    <title lang="en">Sky Sports Main Event Primetime</title>
+    <desc lang="en">Primetime live sport and championship coverage.</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261205100000 +0000" channel="skysportsmainevent.uk">
+    <title lang="en">Sky Sports Main Event Coverage</title>
+    <desc lang="en">Featured live sporting events and highlights.</desc>
+  </programme>
 
+  <!-- Sky Sports Premier League -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="skysportspremierleague.uk">
     <title lang="en">Sky Sports Premier League</title>
     <desc lang="en">Premier League coverage, build-up, and analysis.</desc>
@@ -49,7 +130,16 @@
     <title lang="en">Premier League Classic Matches</title>
     <desc lang="en">Full match replay and highlights.</desc>
   </programme>
+  <programme start="20261203180000 +0000" stop="20261204100000 +0000" channel="skysportspremierleague.uk">
+    <title lang="en">Premier League Matchday &amp; Analysis</title>
+    <desc lang="en">Matchday programming, punditry, and replays.</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261205100000 +0000" channel="skysportspremierleague.uk">
+    <title lang="en">Sky Sports Premier League Coverage</title>
+    <desc lang="en">Premier League fixtures, features, and archive matches.</desc>
+  </programme>
 
+  <!-- Sky Sports F1 -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="skysportsf1.uk">
     <title lang="en">Sky Sports F1</title>
     <desc lang="en">Formula 1 sessions, features, and archive races.</desc>
@@ -58,7 +148,16 @@
     <title lang="en">F1 Trackside &amp; Highlights</title>
     <desc lang="en">Race analysis and paddock interviews.</desc>
   </programme>
+  <programme start="20261203180000 +0000" stop="20261204100000 +0000" channel="skysportsf1.uk">
+    <title lang="en">F1 Archive &amp; Grand Prix Replays</title>
+    <desc lang="en">Classic Grands Prix, documentaries, and highlights.</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261205100000 +0000" channel="skysportsf1.uk">
+    <title lang="en">Sky Sports F1 Coverage</title>
+    <desc lang="en">Formula 1 features, analysis, and race replays.</desc>
+  </programme>
 
+  <!-- Sky Sports Darts -->
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="skysportsdarts.uk">
     <title lang="en">Sky Sports Darts</title>
     <desc lang="en">Live darts tournaments and coverage.</desc>
@@ -67,14 +166,51 @@
     <title lang="en">Darts Classics</title>
     <desc lang="en">Memorable championship matches.</desc>
   </programme>
-
-  <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="4k.relax.1">
-    <title lang="en">4K Ambient &amp; Relax Stream</title>
-    <desc lang="en">Ultra HD ambient scenery and relaxation broadcast.</desc>
+  <programme start="20261203180000 +0000" stop="20261204100000 +0000" channel="skysportsdarts.uk">
+    <title lang="en">Evening Darts &amp; Highlights</title>
+    <desc lang="en">Tournament sessions, nine-darters, and classic legs.</desc>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203180000 +0000" channel="4k.relax.1">
-    <title lang="en">4K Nature &amp; Chill</title>
-    <desc lang="en">Continuous 2160p ambient visuals.</desc>
+  <programme start="20261204100000 +0000" stop="20261205100000 +0000" channel="skysportsdarts.uk">
+    <title lang="en">Sky Sports Darts Coverage</title>
+    <desc lang="en">PDC tournaments, features, and match replays.</desc>
+  </programme>
+
+  <!-- 4K & Specialty Sports -->
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.vsport.plus">
+    <title lang="en">4K V SPORT Plus Live</title>
+    <desc lang="en">Ultra HD football, motorsport, and sports coverage.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.vsport.plus">
+    <title lang="en">4K V SPORT Plus Coverage &amp; Replays</title>
+    <desc lang="en">Ultra HD live sports events and match replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.eleven">
+    <title lang="en">4K ELEVEN Sports</title>
+    <desc lang="en">Ultra HD live football and combat sports feed.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.eleven">
+    <title lang="en">4K ELEVEN Sports Coverage</title>
+    <desc lang="en">Ultra HD football fixtures, combat bouts, and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="super.football">
+    <title lang="en">Super Football Live</title>
+    <desc lang="en">Live international football fixtures and match coverage.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="super.football">
+    <title lang="en">Super Football Matches &amp; Highlights</title>
+    <desc lang="en">International football coverage and match replays.</desc>
+  </programme>
+
+  <!-- DAZN Boxing & Matchroom -->
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="dazn.matchroom.boxing">
+    <title lang="en">DAZN Matchroom Boxing</title>
+    <desc lang="en">Matchroom boxing cards, weigh-ins, and fight replays.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="dazn.matchroom.boxing">
+    <title lang="en">DAZN Matchroom Fight Coverage</title>
+    <desc lang="en">Live boxing events, build-up, and championship replays.</desc>
   </programme>
 
   <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="dazn.boxing.1">
@@ -84,5 +220,123 @@
   <programme start="20261203140000 +0000" stop="20261203180000 +0000" channel="dazn.boxing.1">
     <title lang="en">DAZN Fight Night Replay</title>
     <desc lang="en">Championship boxing replay.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="dazn.boxing.1">
+    <title lang="en">DAZN Boxing 1 Coverage</title>
+    <desc lang="en">Fight cards, weigh-ins, and bout replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="dazn.boxing.2">
+    <title lang="en">DAZN Boxing Event Feed 2</title>
+    <desc lang="en">Live boxing undercard and event stream.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="dazn.boxing.2">
+    <title lang="en">DAZN Boxing Event Feed 2 Coverage</title>
+    <desc lang="en">Boxing event coverage and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="dazn.boxing.3">
+    <title lang="en">DAZN Boxing Event Feed 3</title>
+    <desc lang="en">Live boxing coverage and featured bouts.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="dazn.boxing.3">
+    <title lang="en">DAZN Boxing Event Feed 3 Coverage</title>
+    <desc lang="en">Boxing event coverage and replays.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="dazn.boxing.4">
+    <title lang="en">DAZN Boxing Event Feed 4</title>
+    <desc lang="en">Additional live fight coverage and replays.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="dazn.boxing.4">
+    <title lang="en">DAZN Boxing Event Feed 4 Coverage</title>
+    <desc lang="en">Boxing event coverage and replays.</desc>
+  </programme>
+
+  <!-- Canal Plus Extra PPV & My Team Sports -->
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="canal.plus.extra.8.ppv">
+    <title lang="en">Canal+ Extra 8 PPV Event</title>
+    <desc lang="en">Live event and sports overflow broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="canal.plus.extra.8.ppv">
+    <title lang="en">Canal+ Extra 8 PPV Feed</title>
+    <desc lang="en">Scheduled live event overflow broadcast.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="canal.plus.extra.9.ppv">
+    <title lang="en">Canal+ Extra 9 PPV Event</title>
+    <desc lang="en">Live event and sports overflow broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="canal.plus.extra.9.ppv">
+    <title lang="en">Canal+ Extra 9 PPV Feed</title>
+    <desc lang="en">Scheduled live event overflow broadcast.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="sport.my.team.1">
+    <title lang="en">My Team TV Sports 1</title>
+    <desc lang="en">Dedicated team/event sports broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="sport.my.team.1">
+    <title lang="en">My Team TV Sports 1 Coverage</title>
+    <desc lang="en">Team and event sports coverage.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="sport.my.team.2">
+    <title lang="en">My Team TV Sports 2</title>
+    <desc lang="en">Dedicated team/event sports broadcast.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="sport.my.team.2">
+    <title lang="en">My Team TV Sports 2 Coverage</title>
+    <desc lang="en">Team and event sports coverage.</desc>
+  </programme>
+
+  <!-- 4K Relax Channels -->
+  <programme start="20261203100000 +0000" stop="20261203140000 +0000" channel="4k.relax.1">
+    <title lang="en">4K Ambient &amp; Relax Stream</title>
+    <desc lang="en">Ultra HD ambient scenery and relaxation broadcast.</desc>
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203180000 +0000" channel="4k.relax.1">
+    <title lang="en">4K Nature &amp; Chill</title>
+    <desc lang="en">Continuous 2160p ambient visuals.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.1">
+    <title lang="en">4K Relax 1 — Ambient Scenery</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.2">
+    <title lang="en">4K Relax 2 — Scenery &amp; Soundscapes</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.2">
+    <title lang="en">4K Relax 2 — Ambient Loop</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.3">
+    <title lang="en">4K Relax 3 — Nature &amp; Calm</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.3">
+    <title lang="en">4K Relax 3 — Ambient Loop</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.4">
+    <title lang="en">4K Relax 4 — Horizons</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.4">
+    <title lang="en">4K Relax 4 — Ambient Loop</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+
+  <programme start="20261203100000 +0000" stop="20261203180000 +0000" channel="4k.relax.5">
+    <title lang="en">4K Relax 5 — Tranquil Loops</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261205100000 +0000" channel="4k.relax.5">
+    <title lang="en">4K Relax 5 — Ambient Loop</title>
+    <desc lang="en">2160p relaxation visuals and ambient audio.</desc>
   </programme>
 </tv>
